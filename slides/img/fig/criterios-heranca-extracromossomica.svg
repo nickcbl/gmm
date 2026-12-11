@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="739.8pt" height="335.952pt" viewBox="0 0 739.8 335.952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T01:47:38.272132</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 335.952 
+L 739.8 335.952 
+L 739.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 27.846 164.0952 
+L 360.414 164.0952 
+Q 365.994 164.0952 365.994 158.5512 
+L 365.994 60.9768 
+Q 365.994 55.4328 360.414 55.4328 
+L 27.846 55.4328 
+Q 22.266 55.4328 22.266 60.9768 
+L 22.266 158.5512 
+Q 22.266 164.0952 27.846 164.0952 
+z
+" clip-path="url(#p1e92e46c14)" style="fill: #ffffff; stroke: #1d6b57; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 396.126 164.0952 
+L 728.694 164.0952 
+Q 734.274 164.0952 734.274 158.5512 
+L 734.274 60.9768 
+Q 734.274 55.4328 728.694 55.4328 
+L 396.126 55.4328 
+Q 390.546 55.4328 390.546 60.9768 
+L 390.546 158.5512 
+Q 390.546 164.0952 396.126 164.0952 
+z
+" clip-path="url(#p1e92e46c14)" style="fill: #ffffff; stroke: #5b4a8b; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 27.846 286.0632 
+L 360.414 286.0632 
+Q 365.994 286.0632 365.994 280.5192 
+L 365.994 182.9448 
+Q 365.994 177.4008 360.414 177.4008 
+L 27.846 177.4008 
+Q 22.266 177.4008 22.266 182.9448 
+L 22.266 280.5192 
+Q 22.266 286.0632 27.846 286.0632 
+z
+" clip-path="url(#p1e92e46c14)" style="fill: #ffffff; stroke: #245a7a; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 396.126 286.0632 
+L 728.694 286.0632 
+Q 734.274 286.0632 734.274 280.5192 
+L 734.274 182.9448 
+Q 734.274 177.4008 728.694 177.4008 
+L 396.126 177.4008 
+Q 390.546 177.4008 390.546 182.9448 
+L 390.546 280.5192 
+Q 390.546 286.0632 396.126 286.0632 
+z
+" clip-path="url(#p1e92e46c14)" style="fill: #ffffff; stroke: #9c4a1a; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2f4858" x="21.15" y="31.857891" transform="rotate(-0 21.15 31.857891)">Critérios para aceitar que um caráter é de herança extracromossômica</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #1d6b57" transform="translate(43.47 89.137077)">Não segrega em proporções</text>
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #1d6b57" transform="translate(43.47 104.140495)">mendelianas</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(43.47 132.414555)">em Neurospora, o cruzamento dá</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(43.47 145.617563)">4:4 para genes nucleares, mas</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(43.47 159.260571)">não para os citoplasmáticos</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5b4a8b" x="411.75" y="87.661247" transform="rotate(-0 411.75 87.661247)">Herança materna (uniparental)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(411.75 131.974555)">o resultado do cruzamento depende</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(411.75 145.617563)">de qual linhagem é o parental</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(411.75 158.820571)">protoperitecial (receptor)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #245a7a" transform="translate(43.47 211.380468)">Transmissível por heterocário</text>
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #245a7a" transform="translate(43.47 226.608495)">ou citoducção</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(43.47 254.382555)">o caráter passa junto com o</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(43.47 268.025563)">citoplasma, sem transferência</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(43.47 281.668571)">de núcleo</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #9c4a1a" transform="translate(411.75 211.380468)">Não é mapeável em nenhum</text>
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #9c4a1a" transform="translate(411.75 226.608495)">grupo de ligação nuclear</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(411.75 254.129899)">testes de ligação com marcadores</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(411.75 267.520251)">nucleares dão todos negativos</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1e92e46c14">
+   <rect x="7.2" y="7.2" width="725.4" height="321.552"/>
+  </clipPath>
+ </defs>
+</svg>

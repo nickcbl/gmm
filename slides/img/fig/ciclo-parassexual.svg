@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="739.8pt" height="369.216pt" viewBox="0 0 739.8 369.216" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T01:41:08.408576</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 369.216 
+L 739.8 369.216 
+L 739.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 27.846 183.4992 
+L 138.33 183.4992 
+Q 143.91 183.4992 143.91 177.9552 
+L 143.91 88.6968 
+Q 143.91 83.1528 138.33 83.1528 
+L 27.846 83.1528 
+Q 22.266 83.1528 22.266 88.6968 
+L 22.266 177.9552 
+Q 22.266 183.4992 27.846 183.4992 
+z
+" clip-path="url(#p7b94033523)" style="fill: #ffffff; stroke: #1d6b57; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 146.466501 134.712 
+Q 152.838528 134.712 156.750881 134.712 
+" clip-path="url(#p7b94033523)" style="fill: none; stroke: #1d6b57; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 149.550881 131.112 
+L 156.750881 134.712 
+L 149.550881 138.312 
+z
+" clip-path="url(#p7b94033523)" style="fill: #1d6b57; stroke: #1d6b57; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 168.462 183.4992 
+L 278.946 183.4992 
+Q 284.526 183.4992 284.526 177.9552 
+L 284.526 88.6968 
+Q 284.526 83.1528 278.946 83.1528 
+L 168.462 83.1528 
+Q 162.882 83.1528 162.882 88.6968 
+L 162.882 177.9552 
+Q 162.882 183.4992 168.462 183.4992 
+z
+" clip-path="url(#p7b94033523)" style="fill: #ffffff; stroke: #1d6b57; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 287.082501 134.712 
+Q 293.454528 134.712 297.366881 134.712 
+" clip-path="url(#p7b94033523)" style="fill: none; stroke: #1d6b57; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 290.166881 131.112 
+L 297.366881 134.712 
+L 290.166881 138.312 
+z
+" clip-path="url(#p7b94033523)" style="fill: #1d6b57; stroke: #1d6b57; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 309.078 183.4992 
+L 419.562 183.4992 
+Q 425.142 183.4992 425.142 177.9552 
+L 425.142 88.6968 
+Q 425.142 83.1528 419.562 83.1528 
+L 309.078 83.1528 
+Q 303.498 83.1528 303.498 88.6968 
+L 303.498 177.9552 
+Q 303.498 183.4992 309.078 183.4992 
+z
+" clip-path="url(#p7b94033523)" style="fill: #ffffff; stroke: #5b4a8b; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 427.698501 134.712 
+Q 434.070528 134.712 437.982881 134.712 
+" clip-path="url(#p7b94033523)" style="fill: none; stroke: #5b4a8b; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 430.782881 131.112 
+L 437.982881 134.712 
+L 430.782881 138.312 
+z
+" clip-path="url(#p7b94033523)" style="fill: #5b4a8b; stroke: #5b4a8b; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 449.694 183.4992 
+L 560.178 183.4992 
+Q 565.758 183.4992 565.758 177.9552 
+L 565.758 88.6968 
+Q 565.758 83.1528 560.178 83.1528 
+L 449.694 83.1528 
+Q 444.114 83.1528 444.114 88.6968 
+L 444.114 177.9552 
+Q 444.114 183.4992 449.694 183.4992 
+z
+" clip-path="url(#p7b94033523)" style="fill: #ffffff; stroke: #9c4a1a; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 568.314501 134.712 
+Q 574.686528 134.712 578.598881 134.712 
+" clip-path="url(#p7b94033523)" style="fill: none; stroke: #9c4a1a; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 571.398881 131.112 
+L 578.598881 134.712 
+L 571.398881 138.312 
+z
+" clip-path="url(#p7b94033523)" style="fill: #9c4a1a; stroke: #9c4a1a; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 590.31 183.4992 
+L 700.794 183.4992 
+Q 706.374 183.4992 706.374 177.9552 
+L 706.374 88.6968 
+Q 706.374 83.1528 700.794 83.1528 
+L 590.31 83.1528 
+Q 584.73 83.1528 584.73 88.6968 
+L 584.73 177.9552 
+Q 584.73 183.4992 590.31 183.4992 
+z
+" clip-path="url(#p7b94033523)" style="fill: #ffffff; stroke: #245a7a; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 78.624 336.5136 
+L 661.176 336.5136 
+Q 667.872 336.5136 667.872 329.8608 
+L 667.872 241.7112 
+Q 667.872 235.0584 661.176 235.0584 
+L 78.624 235.0584 
+Q 71.928 235.0584 71.928 241.7112 
+L 71.928 329.8608 
+Q 71.928 336.5136 78.624 336.5136 
+z
+" clip-path="url(#p7b94033523)" style="fill: #eef5f2; stroke: #1d6b57; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #1d6b57" transform="translate(35.09257 96.424932)">1. Anastomose</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #1d6b57" transform="translate(57.202219 110.228077)">de hifas</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(33.195031 133.623312)">linhagens haploides</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(37.048156 145.626047)">diferentes fundem</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(51.115344 157.628781)">o citoplasma</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1d6b57" x="223.704" y="103.556954" transform="rotate(-0 223.704 103.556954)">2. Heterocário</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(178.798531 133.823312)">núcleos haploides</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(174.506344 145.826047)">distintos no mesmo</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(196.379781 157.828781)">citoplasma</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #5b4a8b" transform="translate(310.961797 96.529151)">3. Fusão nuclear</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #5b4a8b" transform="translate(345.6325 110.331397)">(rara)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(311.352031 133.423703)">diploide heterozigoto</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(330.779375 145.425656)">1 em 10⁶–10⁷</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(343.72625 157.828391)">conídios</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #9c4a1a" transform="translate(469.085648 96.194932)">4. Permuta</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #9c4a1a" transform="translate(478.265883 110.458077)">mitótica</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(461.657094 133.423703)">crossing-over em</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(459.082094 145.826437)">quatro cromátides</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(480.82975 157.828391)">→ setores</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #245a7a" x="645.552" y="103.430274" transform="rotate(-0 645.552 103.430274)">5. Haploidização</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(607.978563 133.708469)">não-disjunções</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(587.25825 145.711203)">sucessivas → haploides</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(608.244969 157.713937)">recombinantes</text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2f4858" x="369.9" y="215.1" transform="rotate(-0 369.9 215.1)">Sem meiose, sem cariogamia programada, sem corpo de frutificação.</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1d6b57" x="369.9" y="256.68" transform="rotate(-0 369.9 256.68)">Por que importa</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(53.743438 287.444609)">Permite análise genética e melhoramento em fungos imperfeitos (deuteromicetos), que não têm ciclo sexual:</text>
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(29.125352 301.247754)">Aspergillus niger, Penicillium, Metarhizium, Trichoderma, Candida albicans. Descoberto por Pontecorvo e Roper (1952)</text>
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(110.375547 315.510898)">em A. nidulans, e explorado no Brasil pelo grupo de João Lúcio de Azevedo na ESALQ/USP.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7b94033523">
+   <rect x="7.2" y="7.2" width="725.4" height="354.816"/>
+  </clipPath>
+ </defs>
+</svg>

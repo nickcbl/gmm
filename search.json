@@ -1,0 +1,533 @@
+[
+  {
+    "objectID": "listas/ed3-fungos-eucariotos.html",
+    "href": "listas/ed3-fungos-eucariotos.html",
+    "title": "Estudo dirigido 3 · Fungos, herança extracromossômica e aplicações",
+    "section": "",
+    "text": "NotaComo usar\n\n\n\nAs questões 4, 5 e 6 são problemas de análise de tétrades: traga os cálculos. As últimas questões ligam o conteúdo clássico ao que se faz hoje em genômica e biotecnologia.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 3 · Fungos, herança extracromossômica e aplicações"
+    ]
+  },
+  {
+    "objectID": "listas/ed3-fungos-eucariotos.html#parte-a-recombinação-em-fungos",
+    "href": "listas/ed3-fungos-eucariotos.html#parte-a-recombinação-em-fungos",
+    "title": "Estudo dirigido 3 · Fungos, herança extracromossômica e aplicações",
+    "section": "Parte A · Recombinação em fungos",
+    "text": "Parte A · Recombinação em fungos\n1. Por que fungos como Neurospora crassa e Saccharomyces cerevisiae são organismos privilegiados para o estudo da recombinação? Cite ao menos três características.\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\n\nFase haploide dominante: o fenótipo revela o genótipo diretamente, sem dominância; (ii) os quatro produtos de uma única meiose ficam juntos no asco, permitindo analisar meiose a meiose em vez de amostrar uma população;\nem Neurospora, o asco é ordenado — a ordem dos esporos reflete a geometria do fuso, o que permite medir a distância até o centrômero;\nciclo curto, seleção de auxotrofias em meio mínimo.\n\n\n\n\n2. Explique a diferença entre segregação de primeira divisão e segregação de segunda divisão em um asco ordenado. Qual evento produz a segunda?\n3. O que é conversão gênica? Por que um asco 5:3 ou 3:1 não pode ser explicado por recombinação recíproca, e o que ele revela sobre o intermediário molecular da recombinação?\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nRazões aberrantes indicam que houve heteroduplex — uma região em que as duas fitas vêm de cromátides diferentes e têm bases malpareadas. Se o reparo de malpareamento corrige o heteroduplex, surge 6:2 (conversão completa); se não corrige, a divisão mitótica seguinte separa as fitas e produz 5:3 (conversão pós-meiótica). Foi essa observação que sustentou os modelos de Holliday e, depois, o de reparo de quebra de fita dupla.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 3 · Fungos, herança extracromossômica e aplicações"
+    ]
+  },
+  {
+    "objectID": "listas/ed3-fungos-eucariotos.html#parte-b-problemas-de-análise-de-tétrades",
+    "href": "listas/ed3-fungos-eucariotos.html#parte-b-problemas-de-análise-de-tétrades",
+    "title": "Estudo dirigido 3 · Fungos, herança extracromossômica e aplicações",
+    "section": "Parte B · Problemas de análise de tétrades",
+    "text": "Parte B · Problemas de análise de tétrades\n4. Distância gene–centrômero. Em Neurospora, o cruzamento de uma linhagem selvagem com uma mutante produz 200 ascos ordenados, dos quais 36 mostram padrão de segregação de segunda divisão.\n\nCalcule a distância do gene ao centrômero.\nPor que a fórmula leva o fator ½?\nQual é a distância máxima que esse método consegue medir, e por quê?\n\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\n\n\\(d = \\frac{1}{2} \\times \\frac{36}{200} \\times 100 = 9\\) cM.\nEm uma permuta entre o gene e o centrômero, apenas duas das quatro cromátides são recombinantes, embora todo o asco apresente padrão de segunda divisão. O fator ½ corrige essa contagem.\nO limite teórico é de 50 SDS%, ou seja, 25 cM: a partir de uma permuta por bivalente, permutas múltiplas começam a se cancelar e a frequência satura. Acima disso o método subestima a distância.\n\n\n\n\n5. Tétrades não ordenadas. Em levedura, o cruzamento a⁺ b⁺ × a⁻ b⁻ produz 100 tétrades: 70 ditipos parentais (PD), 2 ditipos não parentais (NPD) e 28 tetratipos (TT).\n\nOs genes estão ligados? Justifique.\nCalcule a distância entre eles.\n\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\n\nSim. Em genes não ligados, a segregação independente produz PD ≈ NPD. Aqui PD (70) ≫ NPD (2), o que só é compatível com ligação.\n\\(d = \\dfrac{\\frac{1}{2}TT + 3\\,NPD}{\\text{total}} \\times 100 =\n\\dfrac{14 + 6}{100} \\times 100 = 20\\) cM.\n\nO termo 3·NPD corrige as permutas duplas: dos quatro tipos de permuta dupla, apenas um gera NPD, de modo que cada NPD observado representa quatro eventos.\n\n\n\n6. Outro cruzamento dá PD = 42, NPD = 40, TT = 118. Qual é a conclusão? Por que a presença de muitos tetratipos não indica ligação neste caso?\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nPD ≈ NPD, logo os genes não estão ligados. Os tetratipos abundantes resultam de permutas entre cada gene e seu centrômero — fenômeno independente da ligação entre os dois genes. Confundir tetratipo com recombinante é o erro mais comum neste tipo de problema.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 3 · Fungos, herança extracromossômica e aplicações"
+    ]
+  },
+  {
+    "objectID": "listas/ed3-fungos-eucariotos.html#parte-c-ciclo-parassexual-e-herança-extracromossômica",
+    "href": "listas/ed3-fungos-eucariotos.html#parte-c-ciclo-parassexual-e-herança-extracromossômica",
+    "title": "Estudo dirigido 3 · Fungos, herança extracromossômica e aplicações",
+    "section": "Parte C · Ciclo parassexual e herança extracromossômica",
+    "text": "Parte C · Ciclo parassexual e herança extracromossômica\n7. Descreva as etapas do ciclo parassexual em Aspergillus nidulans. Por que ele permite mapeamento em espécies sem ciclo sexual conhecido? Que tipo de mapa ele produz (grupos de ligação ou distâncias finas)?\n8. Cite e explique quatro critérios experimentais que distinguem herança extracromossômica de herança nuclear.\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\n\nCruzamento recíproco dá resultados diferentes (herança materna);\na razão mendeliana 1:1 nas tétrades não aparece — todos os esporos têm o fenótipo de um dos pais; (iii) o caráter não mapeia em nenhum grupo de ligação nuclear; (iv) a proporção de células afetadas pode variar continuamente (segregação vegetativa por distribuição ao acaso das organelas); (v) o caráter pode ser curável por tratamentos que eliminam o determinante (brometo de etídio para mtDNA, acriflavina para plasmídeos).\n\n\n\n\n9. Compare os mutantes petite de levedura e poky de Neurospora. O que cada um revela sobre a dependência entre genoma nuclear e genoma mitocondrial?\n10. O fenótipo killer em Paramecium (partículas kappa) foi por muito tempo o exemplo-padrão de “plasmagene”. Hoje sabe-se que kappa é a bactéria endossimbionte Caedibacter taeniospiralis. Por que esse caso continua didático, apesar de a interpretação original ter sido corrigida?\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nPorque ilustra o limite do critério operacional: o caráter preenchia todos os requisitos de herança citoplasmática — e preenchia corretamente, já que o determinante está no citoplasma. O que a genética clássica não podia dizer era o que era o determinante. É também o melhor exemplo da continuidade entre endossimbiose e organela, que é a própria origem de mitocôndrias e cloroplastos.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 3 · Fungos, herança extracromossômica e aplicações"
+    ]
+  },
+  {
+    "objectID": "listas/ed3-fungos-eucariotos.html#parte-d-clonagem-genômica-e-aplicações",
+    "href": "listas/ed3-fungos-eucariotos.html#parte-d-clonagem-genômica-e-aplicações",
+    "title": "Estudo dirigido 3 · Fungos, herança extracromossômica e aplicações",
+    "section": "Parte D · Clonagem, genômica e aplicações",
+    "text": "Parte D · Clonagem, genômica e aplicações\n11. Diferencie seleção de triagem (screening) em um experimento de clonagem. Dê um exemplo de cada no protocolo clássico com pUC e X-Gal.\n12. Por que um vetor de expressão precisa de mais elementos do que um vetor de clonagem? Liste os elementos adicionais e a função de cada um.\n13. Explique por que repetições limitam a montagem de genomas a partir de leituras curtas e como as leituras longas resolvem o problema. Dê um exemplo concreto de repetição em um genoma bacteriano.\n14. Defina genoma central, genoma acessório e pangenoma. Por que Escherichia coli tem pangenoma aberto e Mycobacterium tuberculosis tem pangenoma praticamente fechado?\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nA diferença é ecológica, não técnica. E. coli ocupa muitos nichos — intestino de vários hospedeiros, água, solo — e convive com doadores diversos, de modo que cada novo genoma sequenciado ainda acrescenta genes. M. tuberculosis é patógeno obrigatório, de população essencialmente clonal, com pouquíssima recombinação: novos genomas quase não acrescentam genes novos. Duas linhagens de E. coli podem compartilhar apenas cerca de 60% dos genes e ainda assim ter ANI acima de 96%, porque a ANI é calculada sobre os genes compartilhados.\n\n\n\n15. A anotação funcional por homologia é descrita como propagadora de erro. Explique o mecanismo dessa propagação e indique duas práticas que a reduzem.\n16. O que é vacinologia reversa? Por que ela resolveu o problema do meningococo do sorogrupo B, no qual a abordagem clássica havia falhado?\n17. A Synlogic desenvolveu um E. coli Nissle engenheirado para degradar fenilalanina no intestino de pacientes com fenilcetonúria; o programa foi interrompido em 2024 após a fase 3 não atingir o desfecho. Que variáveis do nicho intestinal podem fazer uma construção que funciona em fermentador falhar in vivo? Relacione pelo menos quatro.\n18. Um kill switch mantido em plasmídeo é proposto como estratégia de contenção biológica. Aponte dois mecanismos genéticos estudados neste curso que podem fazê-lo falhar em uma população grande e sugira como o projeto pode ser tornado mais robusto.\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nFalham por perda do plasmídeo por segregação e por mutação de perda de função no próprio circuito, que é positivamente selecionada porque remove um custo metabólico. Mitigações: integrar o circuito no cromossomo, usar redundância (dois circuitos ortogonais, de modo que a falha exija dois eventos independentes), acoplar a contenção a uma auxotrofia para um metabólito não natural e, no limite, usar recodificação do genoma, em que a dependência é da própria linguagem genética da célula.\n\n\n\n19. Questão integradora. Você recebe um fungo filamentoso isolado do solo do semiárido cearense que produz um composto antibacteriano inédito. Descreva um plano de trabalho que vá do isolado ao produto, indicando em cada etapa qual conteúdo deste curso está sendo aplicado: identificação e taxonomia, sequenciamento e identificação do cluster biossintético, confirmação de que o cluster é responsável pelo composto, aumento de produção e questões de biossegurança e regulação.\n\n\n\n\n\n\nNotaPara entregar\n\n\n\nOs problemas 4, 5 e 6 com os cálculos, mais as questões 8, 14, 17 e 19.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 3 · Fungos, herança extracromossômica e aplicações"
+    ]
+  },
+  {
+    "objectID": "listas/ed1-mutacao.html",
+    "href": "listas/ed1-mutacao.html",
+    "title": "Estudo dirigido 1 · Mutação, mutagênese e reparo",
+    "section": "",
+    "text": "NotaComo usar\n\n\n\nAs questões 1 a 17 são a lista da Profa. Cristina Paiva, mantida integralmente. As questões 18 a 25 foram acrescentadas para cobrir pontos que a bibliografia mais antiga não traz.\nCada questão tem um comentário que pode ser aberto depois da tentativa. Tente responder antes de abrir — a resposta pronta não ensina a montar o raciocínio.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 1 · Mutação, mutagênese e reparo"
+    ]
+  },
+  {
+    "objectID": "listas/ed1-mutacao.html#parte-a-conceitos",
+    "href": "listas/ed1-mutacao.html#parte-a-conceitos",
+    "title": "Estudo dirigido 1 · Mutação, mutagênese e reparo",
+    "section": "Parte A · Conceitos",
+    "text": "Parte A · Conceitos\n1. Defina: mutação sem sentido (nonsense); mutação de sentido trocado (missense); tautômeros; auxotrófico.\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nNonsense: substituição que cria um códon de parada, truncando a proteína. Missense: substituição que troca um aminoácido por outro — o efeito depende de a troca ser conservativa e de a posição ser funcional. Tautômeros: formas alternativas das bases (enol/imino) que pareiam de modo incorreto. Auxotrófico: linhagem que perdeu a capacidade de sintetizar um metabólito e só cresce se ele for fornecido.\n\n\n\n2. Cite causas de mutações espontâneas e discuta a importância das mutações nos estudos genéticos em bactérias.\n3. Supõe-se que a maioria das mutações seja deletéria. Então por que é razoável dizer que elas são essenciais para o processo evolutivo?\n4. Por que uma mutação ao acaso é mais provavelmente deletéria do que benéfica?\n\n\n\n\n\n\nDicaComentário (3 e 4)\n\n\n\n\n\nO argumento é o do relojoeiro: um sistema já ajustado por seleção tem muito mais formas de piorar do que de melhorar. Mas a evolução não precisa que a mutação média seja boa — precisa apenas que alguma seja, e que a seleção a encontre. Em uma população de 10⁹ células, mesmo µ = 10⁻⁹ por gene por geração produz, a cada divisão, pelo menos uma célula mutante para cada gene.\n\n\n\n5. Diferencie mutações espontâneas por inserção, deleção e substituição.\n6. Diferencie transversão de transição.\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nTransição: purina ↔︎ purina ou pirimidina ↔︎ pirimidina (A↔︎G, C↔︎T). Transversão: purina ↔︎ pirimidina. Há quatro transversões possíveis para cada base e uma transição, mas as transições são mais frequentes — porque não distorcem a geometria da dupla hélice e porque a desaminação de 5-metilcitosina gera timina diretamente.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 1 · Mutação, mutagênese e reparo"
+    ]
+  },
+  {
+    "objectID": "listas/ed1-mutacao.html#parte-b-mutagênese",
+    "href": "listas/ed1-mutacao.html#parte-b-mutagênese",
+    "title": "Estudo dirigido 1 · Mutação, mutagênese e reparo",
+    "section": "Parte B · Mutagênese",
+    "text": "Parte B · Mutagênese\n7. Cite agentes mutagênicos de natureza química e física e explique o modo de ação de cada um.\n8. Descreva uma mudança tautomérica e explique como ela pode levar a uma mutação.\n9. Confronte os efeitos mutagênicos de agentes desaminantes, alquilantes e análogos de base.\n10. Dê exemplos de agentes intercalantes. Como essas moléculas atuam como mutagênicos?\n11. Os corantes de acridina induzem mutações de mudança de fase de leitura. Por que a probabilidade de uma mutação de fase ser prejudicial é maior do que a de uma substituição de uma única base?\n12. Por que os raios X são mutagênicos mais potentes do que a radiação UV?\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nRaios X são radiação ionizante: geram radicais livres e quebras de fita dupla, lesão que é difícil de reparar fielmente em bactérias (sem um cromossomo irmão disponível, a recombinação homóloga não tem molde). A UV é não ionizante e produz sobretudo dímeros de pirimidina, para os quais existem vias dedicadas e eficientes (fotorreativação, NER). Potência maior não é “mais energia” apenas: é o tipo de lesão e o repertório de reparo disponível.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 1 · Mutação, mutagênese e reparo"
+    ]
+  },
+  {
+    "objectID": "listas/ed1-mutacao.html#parte-c-reparo-e-teste-de-ames",
+    "href": "listas/ed1-mutacao.html#parte-c-reparo-e-teste-de-ames",
+    "title": "Estudo dirigido 1 · Mutação, mutagênese e reparo",
+    "section": "Parte C · Reparo e teste de Ames",
+    "text": "Parte C · Reparo e teste de Ames\n13. Confronte os mecanismos de reparo que se contrapõem aos efeitos da radiação UV. Qual é o papel da luz visível na reparação de mutações induzidas por UV?\n14. Descreva como o teste de Ames faz a triagem de mutagênicos ambientais. Por que se supõe que um composto positivo no teste de Ames também possa ser carcinogênico?\n15. Para analisar um composto recém-sintetizado (composto Z) quanto ao potencial carcinogênico, você opta pelo teste de Ames, com uma linhagem de Salmonella His⁻ que detecta reversão por substituição de base. Você semeia números iguais de bactérias em cinco placas sem histidina e coloca, no centro de cada uma, um disco embebido em: tampão; três diluições crescentes do composto Z; e composto Z em alta concentração pré-incubado com extrato de fígado de rato. Responda:\n\nVocê consideraria o composto Z carcinogênico? Explique.\nComo interpretaria o padrão de crescimento em cada placa com composto Z?\nPor que existe um halo sem crescimento em volta do disco mais concentrado?\nPor que esse halo não aparece na placa com extrato de fígado?\nO que esses dados revelam sobre as limitações do teste de Ames?\nComo você continuaria a investigação do composto Z?\n\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nO halo é toxicidade, não ausência de mutagênese: em concentração alta o composto mata as bactérias antes que qualquer revertente possa crescer. Por isso o número de revertentes por placa deve ser lido na faixa não tóxica — a curva dose-resposta do teste de Ames tem a forma de sino. A ausência do halo com extrato de fígado indica que o metabolismo hepático destoxifica esse composto; o teste clássico foi desenhado para o caso oposto (pró-mutagênicos que só se tornam ativos após metabolização, como as aflatoxinas). Limitações principais: usa um procarioto, não detecta carcinógenos não genotóxicos (promotores tumorais, agentes epigenéticos), e a fração S9 de rato não reproduz o metabolismo humano.\n\n\n\n16. Descreva: reparo de erro de pareamento (MMR), reparo por excisão de bases (BER), reparo por excisão de nucleotídeos (NER) e reparo direto.\n17. Uma linhagem de Pseudomonas requer arginina, histidina e serina por mutações nonsense em três genes diferentes. Em inóculo grande, surgem colônias Arg⁺ His⁺ Ser⁺ com frequência quase igual à da reversão de cada mutação isolada. Que tipo de mutação explica essa reversão tripla aparente? Como você testaria a hipótese?\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nUma mutação supressora em um tRNA: o anticódon de um tRNA é alterado de modo a ler o códon de parada e inserir um aminoácido, suprimindo as três mutações nonsense de uma vez — desde que as três sejam do mesmo tipo (por exemplo, âmbar, UAG). É por isso que a frequência é a de um único evento. Testes: (i) verificar se as três mutações revertem sempre juntas; (ii) transduzir o marcador para uma linhagem selvagem e ver se o fenótipo supressor viaja junto, mapeando-o em um locus distinto dos três genes; (iii) verificar se o supressor também suprime mutações nonsense não relacionadas.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 1 · Mutação, mutagênese e reparo"
+    ]
+  },
+  {
+    "objectID": "listas/ed1-mutacao.html#parte-d-questões-acrescentadas",
+    "href": "listas/ed1-mutacao.html#parte-d-questões-acrescentadas",
+    "title": "Estudo dirigido 1 · Mutação, mutagênese e reparo",
+    "section": "Parte D · Questões acrescentadas",
+    "text": "Parte D · Questões acrescentadas\n18. O experimento de Luria e Delbrück (1943) comparou a variância do número de mutantes entre culturas paralelas e entre alíquotas de uma mesma cultura. Explique por que a variância, e não a média, foi a medida que decidiu a questão entre mutação pré-adaptativa e adaptação dirigida.\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nSob adaptação dirigida, cada célula adquire resistência ao encontrar o fago, com probabilidade fixa: o número de resistentes segue uma Poisson, em que variância ≈ média. Sob mutação prévia e aleatória, o momento em que a mutação ocorre determina quantos descendentes mutantes existem no final — uma mutação precoce dá um “jackpot”. A distribuição resultante tem variância muito maior que a média. A média não distingue as hipóteses; a flutuação sim.\n\n\n\n19. O que é a taxa de mutação por genoma por geração e por que ela é aproximadamente constante (~0,003) em microrganismos de DNA, apesar de genomas de tamanhos muito diferentes? (regra de Drake)\n20. Defina linhagem mutadora. Por que linhagens mutS ou mutL defeituosas são frequentemente isoladas de infecções crônicas, como as de Pseudomonas aeruginosa em fibrose cística, e por que esse fenótipo tende a ser perdido depois?\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nNo ambiente crônico, sob pressão constante (antibióticos, imunidade), a taxa alta de mutação aumenta a chance de surgir a variante adaptativa; o alelo mutador pega carona (hitchhiking) com ela. Passada a fase de adaptação, o custo — acúmulo de mutações deletérias — passa a predominar, e a seleção favorece a restauração do reparo ou a recuperação do alelo selvagem por recombinação.\n\n\n\n21. O experimento de evolução de longo prazo (LTEE) de Richard Lenski acompanha 12 populações de E. coli desde 1988, hoje além de 82.000 gerações. Uma delas desenvolveu a capacidade de usar citrato em aerobiose (Cit⁺), traço que define a espécie como Cit⁻. Explique por que esse evento foi descrito como contingente e o que isso significa em termos genéticos.\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nO fenótipo Cit⁺ surgiu de uma duplicação/amplificação que colocou o transportador de citrato citT sob um promotor ativo em aerobiose — mas só funcionou porque mutações potenciadoras anteriores já haviam se fixado naquela população. Repetindo a evolução a partir de clones congelados (“replaying the tape”), Cit⁺ só reaparece a partir de clones tardios. Ou seja: a história importa. A mutação continua aleatória, mas a probabilidade de ela ser útil depende do fundo genético acumulado.\n\n\n\n22. Distinga resistência, tolerância e persistência a antibióticos. Qual delas é hereditária e aparece no antibiograma como mudança da CIM?\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nResistência: genética, hereditária, eleva a CIM. Tolerância: a população sobrevive mais tempo à exposição sem mudança de CIM (mata mais devagar). Persistência: uma subpopulação dormente sobrevive, sem ser geneticamente distinta — a progênie é tão sensível quanto a original. Só a primeira é detectada pela CIM; as outras exigem curvas de morte, e são causa frequente de falha terapêutica com antibiograma “sensível”.\n\n\n\n23. A desaminação de 5-metilcitosina gera timina, e não uracila. Por que essa diferença faz dos sítios CpG (e, em bactérias, dos sítios metilados pelo sistema Dcm) pontos quentes de mutação?\n24. Em um experimento de mutagênese por transpóson você obtém 5.000 mutantes e seleciona os incapazes de crescer sem triptofano. Dois deles mapeiam no mesmo gene, mas um cresce lentamente mesmo com triptofano. Que artefato você deve considerar antes de concluir que o gene tem uma segunda função? Como descartá-lo?\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nEfeito polar: a inserção bloqueia a transcrição dos genes a jusante no mesmo operon, de modo que o fenótipo observado pode não ser do gene interrompido. Considere também mutação secundária adquirida durante a construção. O controle decisivo é a complementação em trans com uma cópia selvagem apenas do gene interrompido (postulado 3 de Koch molecular); se o crescimento lento persistir, o problema está em outro lugar.\n\n\n\n25. A edição por CRISPR-Cas9 permite construir uma mutação pontual definida em uma bactéria. Isso torna a mutagênese ao acaso obsoleta? Justifique em termos do que cada abordagem é capaz de descobrir.\n\n\n\n\n\n\nNotaPara entregar\n\n\n\nQuestões 2, 3, 11, 15, 17, 20 e 24, manuscritas ou digitadas, com as referências consultadas. As demais são para estudo e serão discutidas em aula.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 1 · Mutação, mutagênese e reparo"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "\nGenética Molecular de Microrganismos\n",
+    "section": "",
+    "text": "CI0997 · Departamento de Bioquímica e Biologia Molecular · Centro de Ciências · UFC\n\n\n\nComo bactérias, fagos e fungos construíram a genética molecular — e o que a genômica fez com esse conhecimento depois. Material completo da disciplina: aulas, estudos dirigidos e leituras.\n\n\nProf. Nicholas Costa Barroso Lima · nicholas@ufc.br"
+  },
+  {
+    "objectID": "index.html#recursos-da-disciplina",
+    "href": "index.html#recursos-da-disciplina",
+    "title": "\nGenética Molecular de Microrganismos\n",
+    "section": "Recursos da disciplina",
+    "text": "Recursos da disciplina\n\n\n\nCronograma\n\nPlano de ensino e cronograma\n\nEmenta, objetivos, avaliações e o calendário de aulas por unidade.\n\n\n\n\nAulas\n\n19 aulas em slides\n\nApresentações em RevealJS. Use as setas do teclado ou deslize na tela; pressione ? para ver os atalhos.\n\n\n\n\nEstudos\n\nEstudos dirigidos\n\nTrês listas com questões de interpretação, cálculo e análise de dados.\n\n\n\n\nLeituras\n\nBibliografia e artigos\n\nLivros-texto, artigos clássicos e revisões recentes, organizados por aula."
+  },
+  {
+    "objectID": "index.html#como-esta-disciplina-está-organizada",
+    "href": "index.html#como-esta-disciplina-está-organizada",
+    "title": "\nGenética Molecular de Microrganismos\n",
+    "section": "Como esta disciplina está organizada",
+    "text": "Como esta disciplina está organizada\nA referência histórica da disciplina é Azevedo, J. L. Genética de microrganismos, 2. ed., Editora UFG, 2008, complementada por Snyder & Champness, Dale & Park e Brock. Como a edição do livro é de 2008, cada aula traz blocos de Atualização sinalizando o que mudou desde então, com a fonte. A página de Atualizações reúne todas elas em um só lugar.\n\n\n\nU1\n\nBases moleculares\n\nHistórico, ácidos nucleicos, mutação, reparo, expressão gênica em procariotos e genética de bacteriófagos.\n\n\n\n\nU2\n\nTroca genética e recombinação\n\nPlasmídeos, transformação, conjugação, transdução, elementos móveis e recombinação em fungos, algas e protozoários.\n\n\n\n\nU3\n\nEucariotos e aplicações\n\nRegulação em microrganismos eucariotos, clonagem, modificação genética, métodos genéticos, genômica e biotecnologia.\n\n\n\n\n\n\n\n\n\nO site foi construído com atenção à acessibilidade: fonte Atkinson Hyperlegible, contraste mínimo de 4,5:1, texto alternativo em todas as figuras e navegação completa por teclado. Veja a página de acessibilidade — e me escreva se algo não funcionar bem com o seu leitor de tela ou ampliador."
+  },
+  {
+    "objectID": "aulas.html",
+    "href": "aulas.html",
+    "title": "Aulas",
+    "section": "",
+    "text": "Cada aula abre como apresentação no navegador. Navegue com as setas do teclado, deslize o dedo na tela de toque, pressione ? para ver os atalhos, S para abrir as notas do apresentador, F para tela cheia e E para o modo de impressão (que gera o PDF pela função imprimir do navegador). Todas as figuras têm descrição textual.",
+    "crumbs": [
+      "Cronograma",
+      "Aulas (slides)"
+    ]
+  },
+  {
+    "objectID": "aulas.html#unidade-1",
+    "href": "aulas.html#unidade-1",
+    "title": "Aulas",
+    "section": "Unidade 1 · Bases moleculares",
+    "text": "Unidade 1 · Bases moleculares\n\n\n\n#\nAula\nConteúdo\n\n\n\n\n01\nHistórico da genética de microrganismos\nDe Fracastoro à genômica: Griffith, Avery, Luria–Delbrück, Lederberg, Hershey–Chase, Watson–Crick, Jacob–Monod, Fleischmann\n\n\n02\nEstrutura e função dos ácidos nucleicos\nDupla hélice, nucleoide, superenovelamento, replicação teta, transcrição e tradução em procariotos\n\n\n03\nMutação e variação em bactérias\nTipos de mutação, taxas, mutagênicos, teste de Ames, Luria–Delbrück, réplica em placa, LTEE\n\n\n04\nReparo do DNA\nReparo direto, BER, NER, MMR, recombinacional, resposta SOS e mutagênese induzida por estresse\n\n\n05\nExpressão gênica em procariotos\nOperon lac, controle positivo e negativo, operon trp e atenuação, fatores sigma, riboswitches, sRNA\n\n\n06\nGenética de bacteriófagos\nCiclo lítico e lisogênico, λ, mapeamento fino, complementação, sistemas de defesa e CRISPR",
+    "crumbs": [
+      "Cronograma",
+      "Aulas (slides)"
+    ]
+  },
+  {
+    "objectID": "aulas.html#unidade-2",
+    "href": "aulas.html#unidade-2",
+    "title": "Aulas",
+    "section": "Unidade 2 · Troca genética e recombinação",
+    "text": "Unidade 2 · Troca genética e recombinação\n\n\n\n#\nAula\nConteúdo\n\n\n\n\n07\nPlasmídeos\nReplicação, número de cópias, incompatibilidade, partição, toxina–antitoxina, plasmídeos de resistência e virulência\n\n\n08\nTransformação e conjugação\nCompetência natural e artificial, F⁺, Hfr, F′, T4SS, mobilização\n\n\n09\nTransdução e mapeamento\nTransdução generalizada e especializada, conjugação interrompida, cotransdução e fórmula de Wu\n\n\n10\nElementos genéticos móveis\nIS, transpósons compostos e replicativos, integrons, ICE, variação de fase\n\n\n11\nRecombinação em fungos\nAnálise de tétrades, asco ordenado, conversão gênica, ciclo parassexual\n\n\n12\nRecombinação em cianobactérias, protozoários e algas\nTransformação natural em Synechocystis, conjugação em Paramecium, ciclo sexual de Chlamydomonas\n\n\n13\nHerança extracromossômica\nCritérios de identificação, petite, poky, kappa, mtDNA e cloroplasto, endossimbiose",
+    "crumbs": [
+      "Cronograma",
+      "Aulas (slides)"
+    ]
+  },
+  {
+    "objectID": "aulas.html#unidade-3",
+    "href": "aulas.html#unidade-3",
+    "title": "Aulas",
+    "section": "Unidade 3 · Eucariotos, engenharia e aplicações",
+    "text": "Unidade 3 · Eucariotos, engenharia e aplicações\n\n\n\n#\nAula\nConteúdo\n\n\n\n\n14\nRegulação gênica em microrganismos eucariotos\nCromatina, GAL e PHO em levedura, splicing, controle pós-transcricional, RNAi em fungos\n\n\n15\nVetores de clonagem e clonagem gênica\nEnzimas de restrição, plasmídeos, fagemídeos, BAC e YAC, seleção e triagem, Gibson e Golden Gate\n\n\n16\nModificação genética de microrganismos\nRecombinação homóloga, recombineering, CRISPR-Cas9, edição de base, CRISPRi, biossegurança\n\n\n17\nMétodos genéticos de investigação\nGenética direta e reversa, postulados moleculares de Koch, complementação, Tn-Seq, ChIP-seq, RNA-seq\n\n\n18\nGenômica microbiana\nMapa físico, as três gerações de sequenciamento, montagem, anotação, pangenoma, metagenômica, multiômicas\n\n\n19\nMicrorganismos e biotecnologia\nProdutos clássicos, proteínas heterólogas, vacinas, biorremediação, biologia sintética, contenção",
+    "crumbs": [
+      "Cronograma",
+      "Aulas (slides)"
+    ]
+  },
+  {
+    "objectID": "acessibilidade.html",
+    "href": "acessibilidade.html",
+    "title": "Acessibilidade",
+    "section": "",
+    "text": "Este material foi construído para ser usado com leitor de tela, com ampliação, com teclado apenas e em telas pequenas. Se alguma coisa não funcionar bem para você, escreva para nicholas@ufc.br — o ajuste é prioridade, não favor.",
+    "crumbs": [
+      "Cronograma",
+      "Acessibilidade"
+    ]
+  },
+  {
+    "objectID": "acessibilidade.html#atalhos-de-teclado-nas-apresentações",
+    "href": "acessibilidade.html#atalhos-de-teclado-nas-apresentações",
+    "title": "Acessibilidade",
+    "section": "Atalhos de teclado nas apresentações",
+    "text": "Atalhos de teclado nas apresentações\n\n\n\n\n\n\n\nTecla\nAção\n\n\n\n\n→ ← ↑ ↓\nnavegar entre slides\n\n\nEspaço\npróximo slide\n\n\n?\nlista completa de atalhos\n\n\nEsc ou O\nvisão geral de todos os slides\n\n\nM\nmenu de navegação (sumário da aula)\n\n\nS\nnotas do apresentador\n\n\nF\ntela cheia\n\n\nB ou .\nescurecer a tela (pausa)\n\n\nE\nmodo de impressão — depois use imprimir → salvar como PDF\n\n\nAlt + clique\nampliar um ponto do slide\n\n\n\nClicar em uma figura a abre ampliada; Esc fecha.",
+    "crumbs": [
+      "Cronograma",
+      "Acessibilidade"
+    ]
+  },
+  {
+    "objectID": "acessibilidade.html#o-que-foi-feito",
+    "href": "acessibilidade.html#o-que-foi-feito",
+    "title": "Acessibilidade",
+    "section": "O que foi feito",
+    "text": "O que foi feito\n\nTexto\n\nAtkinson Hyperlegible, fonte desenhada pelo Braille Institute para leitores com baixa visão: letras com formas distintas entre si (I, l, 1; O, 0). Títulos em Source Serif 4 e código em JetBrains Mono.\nTamanho base generoso e largura de linha limitada (cerca de 70 caracteres), que reduz a fadiga de leitura.\nO texto do site re-flui com o zoom até 200% sem perda de conteúdo; nada depende de largura fixa.\n\n\n\nCor e contraste\n\nTodas as combinações de texto e fundo foram verificadas por cálculo e atendem ao mínimo 4,5:1 da WCAG 2.1 nível AA (a maioria fica acima de 7:1, nível AAA).\nA cor nunca é a única portadora de informação: nas figuras, cada elemento distinguido por cor também é distinguido por rótulo, forma ou textura.\nA paleta foi escolhida para continuar legível em deuteranopia e protanopia (as formas mais comuns de daltonismo).\nLinks sublinhados no corpo do texto, não apenas coloridos.\n\n\n\nFiguras\n\n21 figuras próprias foram desenhadas para esta disciplina em SVG, com o texto embutido como texto de verdade — ou seja, ele é ampliável sem perder nitidez, selecionável e lido por leitores de tela.\nToda figura tem descrição textual (fig-alt), escrita para transmitir o conteúdo científico, não apenas nomear a imagem. Figuras de dados descrevem a tendência; esquemas descrevem a sequência de passos.\nNenhuma informação essencial aparece apenas na imagem: o texto do slide sempre diz o que a figura mostra.\n\n\n\nNavegação\n\nO site inteiro é navegável por teclado, com indicador de foco visível (contorno sólido, não apenas mudança de cor).\nEstrutura de cabeçalhos hierárquica (um h1 por página, sem saltos de nível), que permite navegar por títulos no leitor de tela.\nBusca disponível em todas as páginas.\nIdioma declarado como pt-BR em todo o site, para que o leitor de tela use a pronúncia correta.\n\n\n\nMovimento\n\nSem transições animadas entre slides, por padrão.\nA regra prefers-reduced-motion é respeitada: quem configurou o sistema para reduzir movimento não vê nenhuma animação.\nNada pisca, nada se move sozinho, nada tem reprodução automática.",
+    "crumbs": [
+      "Cronograma",
+      "Acessibilidade"
+    ]
+  },
+  {
+    "objectID": "acessibilidade.html#o-que-ainda-pode-melhorar",
+    "href": "acessibilidade.html#o-que-ainda-pode-melhorar",
+    "title": "Acessibilidade",
+    "section": "O que ainda pode melhorar",
+    "text": "O que ainda pode melhorar\nPara ser honesto sobre os limites:\n\nAs figuras digitalizadas de livros, reaproveitadas das apresentações originais, têm descrição textual, mas são imagens raster: perdem nitidez com ampliação forte. A substituição gradual por versões vetoriais próprias continua.\nNão há versão em áudio nem transcrição falada das aulas.\nAs apresentações não foram testadas com todos os leitores de tela; os testes feitos até aqui cobrem a estrutura e o texto alternativo, não cada combinação de navegador e leitor.",
+    "crumbs": [
+      "Cronograma",
+      "Acessibilidade"
+    ]
+  },
+  {
+    "objectID": "acessibilidade.html#referências-usadas",
+    "href": "acessibilidade.html#referências-usadas",
+    "title": "Acessibilidade",
+    "section": "Referências usadas",
+    "text": "Referências usadas\n\nWCAG 2.1, nível AA — critérios 1.1.1 (conteúdo não textual), 1.4.3 (contraste mínimo), 1.4.4 (redimensionar texto), 1.4.10 (refluxo), 2.1.1 (teclado), 2.4.7 (foco visível) e 2.3.3 (animação por interação).\neMAG — Modelo de Acessibilidade em Governo Eletrônico, para o contexto brasileiro.\nFonte Atkinson Hyperlegible, Braille Institute of America.",
+    "crumbs": [
+      "Cronograma",
+      "Acessibilidade"
+    ]
+  },
+  {
+    "objectID": "atualizacoes.html",
+    "href": "atualizacoes.html",
+    "title": "Atualizações e correções",
+    "section": "",
+    "text": "Esta página reúne, em um só lugar, os 92 blocos de Atualização e Atenção distribuídos pelas 19 aulas. A revisão comparou o livro de referência da disciplina — Azevedo, Genética de microrganismos, 2. ed., 2008 — e as apresentações já existentes com a literatura corrente.",
+    "crumbs": [
+      "Cronograma",
+      "Atualizações e correções"
+    ]
+  },
+  {
+    "objectID": "atualizacoes.html#o-que-mais-envelheceu",
+    "href": "atualizacoes.html#o-que-mais-envelheceu",
+    "title": "Atualizações e correções",
+    "section": "1. O que mais envelheceu",
+    "text": "1. O que mais envelheceu\n\n\n\nTema\nSituação em 2008\nSituação hoje\n\n\n\n\nSequenciamento\nSanger e o início da 2ª geração\n3 gerações; leitura longa fecha genomas em uma corrida (Aula 18)\n\n\nNúmero de genomas\nalgumas centenas\n732.475 genomas no GTDB R226 (16/04/2025)\n\n\nEdição genética\nrecombinação homóloga e recombineering\nCRISPR-Cas, edição de base e de prime (Aula 16)\n\n\nDefesa anti-fago\nrestrição-modificação e CRISPR\n152 sistemas / 264 subtipos no DefenseFinder 1.2.3 (2024) (Aula 06)\n\n\nTaxonomia de fagos\nCaudovirales, Myoviridae, Siphoviridae, Podoviridae\nfamílias morfológicas abolidas pelo ICTV em 2021–22; classe Caudoviricetes (Aula 06)\n\n\nTransferência horizontal\ntrês mecanismos\nmais vesículas de membrana, nanotubos, GTA e fusão celular (Aula 08)\n\n\nUnidade de comparação\no genoma\no pangenoma (Aula 18)\n\n\nExpressão gênica\nmicroarranjo\nRNA-seq; microarranjo é histórico (Aula 18)\n\n\nTipagem de surtos\nPFGE, RAPD, ribotipagem\nWGS com SNPs e cgMLST (Aula 17)\n\n\nÁrvore da vida\ntrês domínios (Woese)\ncenário de dois domínios, eucariotos dentro de Asgard (Aula 17)\n\n\nBiologia sintética\nnão existia no livro\ngenoma mínimo (2016) e genoma recodificado com 57 códons (2025) (Aula 19)",
+    "crumbs": [
+      "Cronograma",
+      "Atualizações e correções"
+    ]
+  },
+  {
+    "objectID": "atualizacoes.html#correções-de-conteúdo",
+    "href": "atualizacoes.html#correções-de-conteúdo",
+    "title": "Atualizações e correções",
+    "section": "2. Correções de conteúdo",
+    "text": "2. Correções de conteúdo\nPontos em que o material clássico — ou as apresentações atuais da disciplina — afirmam algo que hoje se sabe estar errado ou mal formulado.\n\nHistórico e bases moleculares\n\nFracastoro — a data de 1530 é do poema Syphilis sive morbus Gallicus; a teoria do contágio por seminaria está em De contagione, de 1546. (Aula 01)\nHershey & Chase — o experimento é menos limpo do que os livros sugerem (~20% do ³⁵S fica com as células). Ele convenceu, não provou; a prova decisiva já estava em Avery (1944). (Aula 01)\nWatson & Crick — no mesmo número da Nature saíram os artigos de Franklin & Gosling e de Wilkins. A atribuição exclusiva é injusta e historicamente incorreta. (Aula 01)\nMcClintock — a descoberta dos elementos móveis é de 1944–1951, não de\n\n(Aula 01)\n\nDNA-B — são ~10,5 pb/volta em solução; 10,0 é o valor da fibra cristalina. (Aula 02)\nConteúdo GC não mede parentesco filogenético fino. Foi prática comum até os anos 1990 e ainda aparece em livros; substituído por ANI. (Aula 02)\n\n\n\nMutação e reparo\n\nAberrações cromossômicas numéricas (poliploidia, aneuploidia) não se aplicam a bactérias haploides — o tópico só cabe na parte de fungos. (Aula 03)\nBrometo de etídio é mutagênico fraco em bactérias; a reputação é desproporcional ao dado. (Aula 03)\nEnriquecimento com penicilina não é “seleção negativa” e não isola auxotróficos sozinho — exige réplica em placa depois. (Aula 03)\nTeste de Ames — o halo em volta do disco concentrado é toxicidade, não ausência de mutagênese; a curva dose-resposta tem forma de sino. (Aula 03)\nMutações independentes — a conta “10⁻⁶ × 10⁻⁸ = 10⁻¹⁴” só vale para eventos independentes; falha com bombas de efluxo, mutadores e resistência adquirida horizontalmente. (Aula 03)\nFotorreativação — a luz visível é cofator da fotoliase, que repara lesões; dizer que “a luz repara mutações” inverte a lógica. (Aula 04)\nMMR dependente de Dam/MutH é específico de enterobactérias; a maioria das bactérias usa MutL com atividade endonuclease. (Aula 04)\n\n\n\nExpressão gênica\n\n“Repressão catabólica pela glicose” — o nome engana. O mecanismo é duplo: ausência de controle positivo (AMPc/CRP baixos) e exclusão do indutor. (Aula 05)\nBactérias não têm RNAi — não há Dicer, Argonauta canônico nem miRNA. O pAgo procariótico é guiado por DNA e atua em defesa. (Aula 05)\n“Código de histonas” caiu em desuso; prefira “linguagem” ou “marcas”. (Aula 14)\n\n\n\nTransferência gênica\n\n“10 vezes mais fagos que bactérias” é média de água marinha superficial; no intestino e em sedimentos a razão é bem menor. (Aula 06)\nTransformação artificial × competência natural são fenômenos distintos; dar o mesmo nome aos dois confunde o aluno. (Aula 08)\nConjugação não é “sexo bacteriano”: é unidirecional, não recíproca e não envolve meiose nem fusão. (Aula 08)\nTransdução × conversão lisogênica são confundidas com frequência: na primeira o fago carrega genes do hospedeiro; na segunda, genes do próprio fago. (Aula 09)\nIntegrons não são elementos móveis: não codificam transposase. Movem-se por estarem dentro de transpósons ou plasmídeos. (Aulas 07 e 10)\n\n\n\nFungos, protozoários e algas\n\nLoci mat não são “cromossomos sexuais” e não definem machos e fêmeas. (Aula 11)\nPartículas kappa de Paramecium não são organelas nem plasmídeos: são a bactéria endossimbionte Caedibacter taeniospiralis. (Aula 12)\nCura de plasmídeos por intercalantes falha quando há sistema toxina–antitoxina. (Aula 13)\n\n\n\nMétodos e aplicações\n\nPostulados moleculares de Koch — o passo da complementação em trans é o mais omitido e o mais importante; sem ele não se descarta efeito polar. (Aula 17)\nDGGE, TGGE, RAPD, RFLP, ribotipagem, PFGE — foram substituídas por sequenciamento. Ensine o princípio, não como método de escolha. (Aulas 17 e 18)\nCas9 não é uma tesoura universal e sem risco — há efeito fora do alvo e toxicidade dependente do hospedeiro. (Aula 16)\nCaso Chakrabarty — marco jurídico (primeira patente de organismo vivo nos EUA, 1980), não um sucesso ambiental. (Aula 19)",
+    "crumbs": [
+      "Cronograma",
+      "Atualizações e correções"
+    ]
+  },
+  {
+    "objectID": "atualizacoes.html#o-que-sugiro-retirar",
+    "href": "atualizacoes.html#o-que-sugiro-retirar",
+    "title": "Atualizações e correções",
+    "section": "3. O que sugiro retirar",
+    "text": "3. O que sugiro retirar\n\n\n\n\n\n\n\n\nItem\nOnde\nMotivo\n\n\n\n\nAberrações cromossômicas numéricas em bactérias\nAula 03\nNão se aplica a organismo haploide\n\n\nMicroarranjo como método corrente\nAula 18\nSubstituído por RNA-seq; manter só como conceito\n\n\nPFGE, RAPD e ribotipagem como métodos de tipagem\nAulas 17 e 18\nSubstituídos por WGS; manter o princípio físico do PFGE\n\n\nListas de “projetos genoma concluídos”\nAula 01\nDesatualizam em meses; substituídas pelo número corrente do GTDB\n\n\nNomes Myoviridae, Siphoviridae, Podoviridae como táxons\nAula 06\nAbolidos pelo ICTV; usáveis apenas como descrição morfológica\n\n\nConteúdo GC como critério taxonômico\nAula 02\nSubstituído por ANI\n\n\nImagens de slide inteiro (capturas de tela com texto embutido)\ndecks antigos\nNão são acessíveis a leitor de tela e não escalam; foram substituídas por figuras vetoriais próprias",
+    "crumbs": [
+      "Cronograma",
+      "Atualizações e correções"
+    ]
+  },
+  {
+    "objectID": "atualizacoes.html#o-que-sugiro-acrescentar",
+    "href": "atualizacoes.html#o-que-sugiro-acrescentar",
+    "title": "Atualizações e correções",
+    "section": "4. O que sugiro acrescentar",
+    "text": "4. O que sugiro acrescentar\n\nSistemas de defesa procarióticos como tópico próprio, e não como apêndice do CRISPR (Aula 06).\nResistência antimicrobiana com os números do GRAM/Lancet 2024: 1,14 milhão de mortes atribuíveis em 2021 e projeção de 39,1 milhões acumuladas entre 2025 e 2050 (Aula 07).\nPangenoma como unidade de análise (Aula 18).\nDistinção entre resistência, tolerância e persistência, que explica falha terapêutica com antibiograma “sensível” (Aula 03, ED 1).\nTerapia fágica com o estado atual dos ensaios clínicos (Aula 06).\nGenomas sintéticos e recodificados, incluindo E. coli Syn57 (2025) (Aula 19).\nPrevisão de estrutura (AlphaFold, Foldseek) como via de anotação funcional (Aula 18).\nUm caso de insucesso — o encerramento da Synlogic em 2024 após a fase 3 em fenilcetonúria — para mostrar que expressão em laboratório não é expressão no nicho (Aula 19).",
+    "crumbs": [
+      "Cronograma",
+      "Atualizações e correções"
+    ]
+  },
+  {
+    "objectID": "atualizacoes.html#fontes-das-atualizações",
+    "href": "atualizacoes.html#fontes-das-atualizações",
+    "title": "Atualizações e correções",
+    "section": "5. Fontes das atualizações",
+    "text": "5. Fontes das atualizações\n\nGBD 2021 Antimicrobial Resistance Collaborators. The Lancet, 2024.\nTESSON, F. et al. Peer Community Journal, v. 4, e91, 2024 (DefenseFinder 1.2.3).\nTURNER, D. et al. Archives of Virology, v. 168, n. 74, 2023 (ICTV).\nGTDB R226, 16 de abril de 2025.\nROBERTSON, W. E. et al. Science, v. 390, eady4368, 2025 (Syn57).\nMAKAROVA, K. S. et al. Nature Reviews Microbiology, v. 18, 2020 (classificação CRISPR-Cas).\nHUTCHISON, C. A. et al. Science, v. 351, 2016 (JCVI-syn3.0).\nLTEE — 82.000 gerações (dados de novembro de 2025), hoje conduzido por Jeffrey Barrick.\nComunicados públicos da Synlogic sobre a descontinuação do estudo Synpheny-3 (2024).\n\nA lista completa, com todas as entradas em formato BibTeX, está em Leituras.",
+    "crumbs": [
+      "Cronograma",
+      "Atualizações e correções"
+    ]
+  },
+  {
+    "objectID": "cronograma.html",
+    "href": "cronograma.html",
+    "title": "Cronograma e plano de ensino",
+    "section": "",
+    "text": "Código\nCI0997\n\n\nCurso\nBacharelado em Biotecnologia (e áreas correlatas)\n\n\nCarga horária\n64 h (teórica)\n\n\nEncontros\nsegundas e quartas-feiras\n\n\nProfessor\nNicholas Costa Barroso Lima — nicholas@ufc.br\n\n\nDepartamento\nBioquímica e Biologia Molecular · Centro de Ciências · UFC\n\n\n\n\n\nProporcionar ao estudante uma compreensão aprofundada dos mecanismos genéticos moleculares dos microrganismos e de suas aplicações em ciência e biotecnologia.\n\n\n\n\nCompreender a organização do material genético microbiano.\nIdentificar os tipos e mecanismos de mutação.\nAnalisar mecanismos de controle da expressão gênica.\nReconhecer mecanismos de transferência gênica.\nAvaliar a contribuição dos microrganismos para a biotecnologia.\nAplicar conceitos de engenharia genética e de edição gênica moderna.",
+    "crumbs": [
+      "Cronograma",
+      "Cronograma e plano de ensino"
+    ]
+  },
+  {
+    "objectID": "cronograma.html#a-disciplina",
+    "href": "cronograma.html#a-disciplina",
+    "title": "Cronograma e plano de ensino",
+    "section": "",
+    "text": "Código\nCI0997\n\n\nCurso\nBacharelado em Biotecnologia (e áreas correlatas)\n\n\nCarga horária\n64 h (teórica)\n\n\nEncontros\nsegundas e quartas-feiras\n\n\nProfessor\nNicholas Costa Barroso Lima — nicholas@ufc.br\n\n\nDepartamento\nBioquímica e Biologia Molecular · Centro de Ciências · UFC\n\n\n\n\n\nProporcionar ao estudante uma compreensão aprofundada dos mecanismos genéticos moleculares dos microrganismos e de suas aplicações em ciência e biotecnologia.\n\n\n\n\nCompreender a organização do material genético microbiano.\nIdentificar os tipos e mecanismos de mutação.\nAnalisar mecanismos de controle da expressão gênica.\nReconhecer mecanismos de transferência gênica.\nAvaliar a contribuição dos microrganismos para a biotecnologia.\nAplicar conceitos de engenharia genética e de edição gênica moderna.",
+    "crumbs": [
+      "Cronograma",
+      "Cronograma e plano de ensino"
+    ]
+  },
+  {
+    "objectID": "cronograma.html#programa-por-unidade",
+    "href": "cronograma.html#programa-por-unidade",
+    "title": "Cronograma e plano de ensino",
+    "section": "Programa por unidade",
+    "text": "Programa por unidade\nAs datas abaixo são as do semestre 2025.1, mantidas como referência de ritmo. Cada linha aponta para os slides correspondentes neste site.\n\nUnidade 1 · Bases moleculares\n\n\n\nData\nTema\nMaterial\n\n\n\n\n31/03\nIntrodução e histórico da genética de microrganismos\nAula 01\n\n\n02/04\nEstrutura e função dos ácidos nucleicos\nAula 02\n\n\n07/04\nReplicação e transcrição em bactérias\nAula 02\n\n\n09/04\nTradução em procariotos\nAula 02\n\n\n14/04\nTipos e mecanismos de mutação\nAula 03\n\n\n16/04\nIsolamento e seleção de mutantes\nAula 03\n\n\n21/04\nFeriado (Tiradentes)\n—\n\n\n23/04\nMecanismos de reparo do DNA\nAula 04\n\n\n28/04\nControle da expressão gênica em procariotos\nAula 05\n\n\n—\nGenética de bacteriófagos\nAula 06\n\n\n30/04\nRevisão\nED 1\n\n\n05/05\nAvaliação Progressiva 1\n—\n\n\n\n\n\nUnidade 2 · Troca genética e recombinação\n\n\n\nData\nTema\nMaterial\n\n\n\n\n12/05\nGenética de bacteriófagos\nAula 06\n\n\n14/05\nPlasmídeos: estrutura, função e aplicações\nAula 07\n\n\n19/05\nTransferência gênica: transformação e conjugação\nAula 08\n\n\n21/05\nTransferência gênica: transdução e mapeamento\nAula 09\n\n\n—\nElementos genéticos móveis\nAula 10\n\n\n26/05\nRecombinação em fungos\nAula 11\n\n\n28/05\nRecombinação em cianobactérias, protozoários e algas\nAula 12\n\n\n02/06\nHerança extracromossômica\nAula 13\n\n\n09/06\nRevisão\nED 2\n\n\n11/06\nAvaliação Progressiva 2\n—\n\n\n\n\n\nUnidade 3 · Eucariotos, engenharia e aplicações\n\n\n\nData\nTema\nMaterial\n\n\n\n\n18/06\nRegulação gênica em microrganismos eucariontes\nAula 14\n\n\n23/06\nVetores de clonagem e clonagem gênica\nAula 15\n\n\n25/06\nModificação genética de microrganismos e CRISPR\nAula 16\n\n\n30/06\nMétodos genéticos de investigação\nAula 17\n\n\n02/07\nGenômica microbiana e bioinformática\nAula 18\n\n\n07/07\nEstudo de caso: evolução experimental (LTEE)\nAula 03\n\n\n09/07\nMicrorganismos e biotecnologia\nAula 19\n\n\n14/07\nBioética e implicações da edição genética\nAula 19\n\n\n16/07\nRevisão\nED 3\n\n\n23/07\nAvaliação Progressiva 3\n—\n\n\n\n\n\n\n\n\n\nAvisoObservação sobre as datas\n\n\n\n\n\nOs dois documentos de 2025.1 (o Plano de Ensino e o arquivo Cronograma 2025.1) trazem datas diferentes para as mesmas provas — por exemplo, a Prova 1 aparece em 05/05 em um e em 28/04 no outro. A tabela acima segue o Plano de Ensino. Vale consolidar os dois arquivos em um só antes do próximo semestre.",
+    "crumbs": [
+      "Cronograma",
+      "Cronograma e plano de ensino"
+    ]
+  },
+  {
+    "objectID": "cronograma.html#avaliação",
+    "href": "cronograma.html#avaliação",
+    "title": "Cronograma e plano de ensino",
+    "section": "Avaliação",
+    "text": "Avaliação\n\nTrês avaliações progressivas (AP1, AP2, AP3), cada uma com 100 min de duração. O aluno só pode deixar a sala 30 min após o início.\nAvaliação final (AF): aborda todo o conteúdo da disciplina.\nSegunda chamada: é um direito do aluno, mas depende de requisição por e-mail (nicholas@ufc.br). Pode ser escrita ou oral, a critério do professor. Não há terceira chamada.\nFrequência mínima de 75%. A universidade já considera que imprevistos de saúde, congressos e aulas de campo de outras disciplinas cabem nos 25% de faltas a que o aluno tem direito.",
+    "crumbs": [
+      "Cronograma",
+      "Cronograma e plano de ensino"
+    ]
+  },
+  {
+    "objectID": "cronograma.html#metodologia",
+    "href": "cronograma.html#metodologia",
+    "title": "Cronograma e plano de ensino",
+    "section": "Metodologia",
+    "text": "Metodologia\nAulas expositivas dialogadas com apoio de slides, vídeos e artigos científicos; discussão de estudos de caso; leituras dirigidas e questionários (estudos dirigidos); revisões antes de cada avaliação.\nA bibliografia completa está em Leituras.",
+    "crumbs": [
+      "Cronograma",
+      "Cronograma e plano de ensino"
+    ]
+  },
+  {
+    "objectID": "leituras/leituras.html",
+    "href": "leituras/leituras.html",
+    "title": "Leituras",
+    "section": "",
+    "text": "AZEVEDO, J. L. Genética de microrganismos. 2. ed. Goiânia: Editora UFG, 2008. É a espinha dorsal do programa: a sequência de capítulos corresponde à sequência das unidades. Como a edição é de 2008, cada aula traz blocos de Atualização com o que mudou desde então — veja Atualizações.",
+    "crumbs": [
+      "Cronograma",
+      "Leituras"
+    ]
+  },
+  {
+    "objectID": "leituras/leituras.html#livro-de-referência-da-disciplina",
+    "href": "leituras/leituras.html#livro-de-referência-da-disciplina",
+    "title": "Leituras",
+    "section": "",
+    "text": "AZEVEDO, J. L. Genética de microrganismos. 2. ed. Goiânia: Editora UFG, 2008. É a espinha dorsal do programa: a sequência de capítulos corresponde à sequência das unidades. Como a edição é de 2008, cada aula traz blocos de Atualização com o que mudou desde então — veja Atualizações.",
+    "crumbs": [
+      "Cronograma",
+      "Leituras"
+    ]
+  },
+  {
+    "objectID": "leituras/leituras.html#bibliografia-básica",
+    "href": "leituras/leituras.html#bibliografia-básica",
+    "title": "Leituras",
+    "section": "Bibliografia básica",
+    "text": "Bibliografia básica\n\nHENKIN, T. M.; PETERS, J. E. Snyder & Champness Molecular Genetics of Bacteria. 5. ed. Washington: ASM Press, 2020. O texto mais próximo do conteúdo desta disciplina; use-o como primeira consulta para mecanismo.\nMADIGAN, M. T. et al. Brock — Biologia dos Micro-organismos. 14. ed. Porto Alegre: Artmed, 2021.\nGRIFFITHS, A. J. F. et al. Introdução à Genética. 12. ed. Rio de Janeiro: Guanabara Koogan, 2020. Para análise de tétrades e problemas de mapeamento.\nDALE, J. W.; PARK, S. F. Molecular Genetics of Bacteria. 5. ed. Chichester: Wiley-Blackwell, 2010.\nALBERTS, B. et al. Biologia Molecular da Célula. 6. ed. Porto Alegre: Artmed, 2017.\nWATSON, J. D. et al. Biologia Molecular do Gene. 7. ed. Porto Alegre: Artmed, 2018.",
+    "crumbs": [
+      "Cronograma",
+      "Leituras"
+    ]
+  },
+  {
+    "objectID": "leituras/leituras.html#bibliografia-complementar",
+    "href": "leituras/leituras.html#bibliografia-complementar",
+    "title": "Leituras",
+    "section": "Bibliografia complementar",
+    "text": "Bibliografia complementar\n\nFLINT, S. J. et al. Principles of Virology. 5. ed. Washington: ASM Press,\n\n\n\nBROWN, T. A. Gene Cloning and DNA Analysis: An Introduction. 7. ed. Chichester: Wiley-Blackwell, 2016.\nGLAZER, A. N.; NIKAIDO, H. Microbial Biotechnology. 2. ed. Cambridge: Cambridge University Press, 2007.\nPEVSNER, J. Bioinformatics and Functional Genomics. 3. ed. Hoboken: Wiley, 2015.\nFINCHAM, J. R. S. Fungal Genetics. Oxford: Blackie, 1989. Antigo, mas ainda a melhor exposição de ciclo parassexual.\nZIMMER, C. A Planet of Viruses. 3. ed. Chicago: University of Chicago Press, 2021.",
+    "crumbs": [
+      "Cronograma",
+      "Leituras"
+    ]
+  },
+  {
+    "objectID": "leituras/leituras.html#artigos-clássicos-por-aula",
+    "href": "leituras/leituras.html#artigos-clássicos-por-aula",
+    "title": "Leituras",
+    "section": "Artigos clássicos, por aula",
+    "text": "Artigos clássicos, por aula\n\n\n\n\n\n\n\nAula\nLeitura\n\n\n\n\n01\nGriffith (1928); Avery, MacLeod & McCarty (1944); Hershey & Chase (1952); Watson & Crick (1953); Franklin & Gosling (1953)\n\n\n01, 17\nFleischmann et al. (1995) — o primeiro genoma completo\n\n\n03\nLuria & Delbrück (1943); Lederberg & Lederberg (1952)\n\n\n03\nFoster (2007) — mutagênese induzida por estresse\n\n\n03\nBlount, Borland & Lenski (2008) — contingência histórica no LTEE\n\n\n05\nJacob & Monod (1961); Storz, Vogel & Wassarman (2011) — sRNA\n\n\n05\nBreaker (2022) — riboswitches, revisão recente\n\n\n06\nBarrangou et al. (2007); Jinek et al. (2012)\n\n\n08\nLederberg & Tatum (1946); Johnston et al. (2014) — transformação natural\n\n\n10\nSiguier, Gourbeyre & Chandler (2014) — sequências de inserção\n\n\n10\nPartridge et al. (2018) — integrons, transpósons e resistência\n\n\n13\nStrassert et al. (2021) — filogenia e endossimbiose\n\n\n16\nMakarova et al. (2020) — classificação dos sistemas CRISPR-Cas\n\n\n18\nParks et al. (2022) — GTDB e a taxonomia baseada em genoma\n\n\n19\nHutchison et al. (2016) — genoma mínimo; Robertson et al. (2025) — E. coli Syn57",
+    "crumbs": [
+      "Cronograma",
+      "Leituras"
+    ]
+  },
+  {
+    "objectID": "leituras/leituras.html#revisões-e-dados-recentes-citados-nas-aulas",
+    "href": "leituras/leituras.html#revisões-e-dados-recentes-citados-nas-aulas",
+    "title": "Leituras",
+    "section": "Revisões e dados recentes citados nas aulas",
+    "text": "Revisões e dados recentes citados nas aulas\n\nResistência antimicrobiana — GBD 2021 Antimicrobial Resistance Collaborators. Global burden of bacterial antimicrobial resistance 1990–2021. The Lancet, 2024. (1,14 milhão de mortes atribuíveis em 2021; projeção de 39,1 milhões acumuladas entre 2025 e 2050.)\nSistemas de defesa — Tesson et al. Peer Community Journal, v. 4, e91, 2024. (DefenseFinder: 152 sistemas, 264 subtipos.)\nTaxonomia de fagos — Turner et al. Archives of Virology, v. 168,\n\n74, 2023. (Abolição de Caudovirales, Myoviridae, Siphoviridae e Podoviridae; classe Caudoviricetes e nomes binomiais.)\n\nTaxonomia bacteriana — GTDB R226 (16/04/2025): 732.475 genomas, 136.646 espécies bacterianas e 6.968 de arqueias.\nGenoma recodificado — Robertson et al. Science, v. 390, eady4368,\n\n(E. coli Syn57: 57 códons, mais de 101.000 códons recodificados.)",
+    "crumbs": [
+      "Cronograma",
+      "Leituras"
+    ]
+  },
+  {
+    "objectID": "leituras/leituras.html#como-citar-neste-curso",
+    "href": "leituras/leituras.html#como-citar-neste-curso",
+    "title": "Leituras",
+    "section": "Como citar neste curso",
+    "text": "Como citar neste curso\nUse ABNT NBR 6023. Os trabalhos entregues devem trazer a lista de referências ao final e indicar o DOI quando houver. O arquivo ref.bib deste site contém as entradas de todas as referências citadas nas aulas, prontas para uso em Zotero, Mendeley ou LaTeX.",
+    "crumbs": [
+      "Cronograma",
+      "Leituras"
+    ]
+  },
+  {
+    "objectID": "leituras/leituras.html#referências",
+    "href": "leituras/leituras.html#referências",
+    "title": "Leituras",
+    "section": "Referências",
+    "text": "Referências\n\n\nAVERY, Oswald T.; MACLEOD, Colin M.; MCCARTY, Maclyn. Studies on the chemical nature of the substance inducing transformation of pneumococcal types. Journal of Experimental Medicine, v. 79, n. 2, p. 137–158, 1944.\n\n\nAZEVEDO, João Lúcio de. Genética de microrganismos. 2. ed. Goiânia: Editora UFG, 2008.\n\n\nBARRANGOU, Rodolphe et al. CRISPR provides acquired resistance against viruses in prokaryotes. Science, v. 315, p. 1709–1712, 2007.\n\n\nBLOUNT, Zachary D.; BORLAND, Christina Z.; LENSKI, Richard E. Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli. PNAS, v. 105, n. 23, p. 7899–7906, 2008.\n\n\nBOTSTEIN, David; FINK, Gerald R. Yeast genetics: a toolkit that keeps giving. Genetics, v. 189, n. 3, p. 695–704, 2011.\n\n\nBREAKER, Ronald R. The biochemical landscape of riboswitch ligands. Biochemistry, v. 61, n. 3, p. 137–149, 2022.\n\n\nDALE, Jeremy W.; PARK, Simon F. Molecular Genetics of Bacteria. 5. ed. Chichester: Wiley-Blackwell, 2010.\n\n\nFLEISCHMANN, Robert D. et al. Whole-genome random sequencing and assembly of Haemophilus influenzae Rd. Science, v. 269, p. 496–512, 1995.\n\n\nFOSTER, Patricia L. Stress-induced mutagenesis in bacteria. Critical Reviews in Biochemistry and Molecular Biology, v. 42, n. 5, p. 373–397, 2007.\n\n\nFRANKLIN, Rosalind E.; GOSLING, Raymond G. Molecular configuration in sodium thymonucleate. Nature, v. 171, p. 740–741, 1953.\n\n\nFREDENS, Julius et al. Total synthesis of Escherichia coli with a recoded genome. Nature, v. 569, p. 514–518, 2019.\n\n\nGBD 2021 ANTIMICROBIAL RESISTANCE COLLABORATORS. Global burden of bacterial antimicrobial resistance 1990–2021: a systematic analysis with forecasts to 2050. The Lancet, v. 404, n. 10459, p. 1199–1226, 2024.\n\n\nGRIFFITH, Frederick. The significance of pneumococcal types. Journal of Hygiene, v. 27, n. 2, p. 113–159, 1928.\n\n\nHENKIN, Tina M.; PETERS, Joseph E. Molecular Genetics of Bacteria. 5. ed. Washington, DC: ASM Press, 2020.\n\n\nHERSHEY, Alfred D.; CHASE, Martha. Independent functions of viral protein and nucleic acid in growth of bacteriophage. Journal of General Physiology, v. 36, n. 1, p. 39–56, 1952.\n\n\nHUTCHISON, Clyde A. et al. Design and synthesis of a minimal bacterial genome. Science, v. 351, n. 6280, p. aad6253, 2016.\n\n\nJACOB, François; MONOD, Jacques. Genetic regulatory mechanisms in the synthesis of proteins. Journal of Molecular Biology, v. 3, p. 318–356, 1961.\n\n\nJINEK, Martin et al. A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity. Science, v. 337, p. 816–821, 2012.\n\n\nJOHNSTON, Calum et al. Bacterial transformation: distribution, shared mechanisms and divergent control. Nature Reviews Microbiology, v. 12, p. 181–196, 2014.\n\n\nLEDERBERG, Joshua. Reminiscences: Escherichia coli K-12 and recombination. Genetics, v. 154, p. 423–426, 2000.\n\n\nLEDERBERG, Joshua; TATUM, Edward L. Gene recombination in Escherichia coli. Nature, v. 158, p. 558, 1946.\n\n\nLENSKI, Richard E. et al. Sustained fitness gains and variability in fitness trajectories in the long-term evolution experiment with Escherichia coli. Proceedings of the Royal Society B, v. 282, p. 20152292, 2015.\n\n\nLURIA, Salvador E.; DELBRÜCK, Max. Mutations of bacteria from virus sensitivity to virus resistance. Genetics, v. 28, n. 6, p. 491–511, 1943.\n\n\nMADIGAN, Michael T. et al. Brock: Biologia dos Micro-organismos. 14. ed. Porto Alegre: Artmed, 2016.\n\n\nMAKAROVA, Kira S. et al. Evolutionary classification of CRISPR–Cas systems: a burst of class 2 and derived variants. Nature Reviews Microbiology, v. 18, p. 67–83, 2020.\n\n\nMAURA, Damien; DEBARBIEUX, Laurent. Bacteriophages as twenty-first century antibacterial tools for food and medicine. Applied Microbiology and Biotechnology, v. 90, p. 851–859, 2011.\n\n\nNIELSEN, Jakob Blæsbjerg; MORTENSEN, Uffe Hasbro. Genome engineering of filamentous fungi for natural product discovery. Current Opinion in Chemical Biology, v. 53, p. 200–206, 2019.\n\n\nPALLEN, Mark J.; WREN, Brendan W. Bacterial pathogenomics. Nature, v. 449, p. 835–842, 2007.\n\n\nPARIKKA, Kaisa J. et al. Deciphering the virus-to-prokaryote ratio (VPR): insights into virus–host relationships in a variety of ecosystems. Biological Reviews, v. 92, n. 2, p. 1081–1100, 2017.\n\n\nPARKS, Donovan H. et al. GTDB: an ongoing census of bacterial and archaeal diversity through a phylogenetically consistent, rank normalized and complete genome-based taxonomy. Nucleic Acids Research, v. 50, n. D1, p. D785–D794, 2022.\n\n\nPARTRIDGE, Sally R. et al. Mobile genetic elements associated with antimicrobial resistance. Clinical Microbiology Reviews, v. 31, n. 4, p. e00088–17, 2018.\n\n\nPEAD, Patrick J. Benjamin Jesty: new light in the dawn of vaccination. The Lancet, v. 362, n. 9401, p. 2104–2109, 2003.\n\n\nRIEDEL, Stefan. Edward Jenner and the history of smallpox and vaccination. Baylor University Medical Center Proceedings, v. 18, n. 1, p. 21–25, 2005.\n\n\nROBERTSON, Wesley E. et al. Escherichia coli with a 57-codon genetic code. Science, v. 390, n. 6771, p. eady4368, 2025.\n\n\nSIGUIER, Patricia; GOURBEYRE, Edith; CHANDLER, Michael. Bacterial insertion sequences: their genomic impact and diversity. FEMS Microbiology Reviews, v. 38, n. 5, p. 865–891, 2014.\n\n\nSMIT, Pieter; HENIGER, Johannes. Antoni van Leeuwenhoek (1632–1723) and the discovery of bacteria. Antonie van Leeuwenhoek, v. 41, p. 217–228, 1975.\n\n\nSTORZ, Gisela; VOGEL, Jörg; WASSARMAN, Karen M. Regulation by small RNAs in bacteria: expanding frontiers. Molecular Cell, v. 43, n. 6, p. 880–891, 2011.\n\n\nSTRASSERT, Jürgen F. H. et al. A molecular timescale for eukaryote evolution with implications for the origin of red algal-derived plastids. Nature Communications, v. 12, p. 1879, 2021.\n\n\nTESSON, Florian et al. A comprehensive resource for exploring antiphage defense: DefenseFinder webservice, wiki and databases. Peer Community Journal, v. 4, p. e91, 2024.\n\n\nTODD, Robert T.; FORCHE, Anja; SELMECKI, Anna. Ploidy variation in fungi: polyploidy, aneuploidy, and genome evolution. Microbiology Spectrum, v. 5, n. 4, p. FUNK-0051-2016, 2017.\n\n\nTURNER, Dann et al. Abolishment of morphology-based taxa and change to binomial species names: 2022 taxonomy update of the ICTV bacterial viruses subcommittee. Archives of Virology, v. 168, p. 74, 2023.\n\n\nWATSON, James D.; CRICK, Francis H. C. Molecular structure of nucleic acids: a structure for deoxyribose nucleic acid. Nature, v. 171, p. 737–738, 1953.",
+    "crumbs": [
+      "Cronograma",
+      "Leituras"
+    ]
+  },
+  {
+    "objectID": "listas/ed2-transferencia.html",
+    "href": "listas/ed2-transferencia.html",
+    "title": "Estudo dirigido 2 · Transferência gênica e mapeamento",
+    "section": "",
+    "text": "NotaComo usar\n\n\n\nEsta lista cobre plasmídeos, transformação, conjugação, transdução, elementos móveis e mapeamento. As questões 5, 6 e 7 são problemas numéricos: faça as contas antes de abrir o comentário.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 2 · Transferência gênica e mapeamento"
+    ]
+  },
+  {
+    "objectID": "listas/ed2-transferencia.html#parte-a-conceitos",
+    "href": "listas/ed2-transferencia.html#parte-a-conceitos",
+    "title": "Estudo dirigido 2 · Transferência gênica e mapeamento",
+    "section": "Parte A · Conceitos",
+    "text": "Parte A · Conceitos\n1. Compare transformação, conjugação e transdução quanto a: natureza do DNA transferido, necessidade de contato célula-célula, sensibilidade a DNase no meio, tamanho típico do fragmento transferido e dependência de um vetor biológico.\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nO teste da DNase é o critério experimental clássico: só a transformação é abolida, porque só nela o DNA passa livre pelo meio. O da câmara com filtro de vidro sinterizado (experimento de Davis) separa conjugação (exige contato, é abolida) de transdução (mediada por partícula filtrável, não é).\n\n\n\n2. O que é competência natural? Por que ela é descrita como um estado fisiológico regulado, e não como uma propriedade constitutiva? Cite dois sinais que a induzem em espécies diferentes.\n3. Explique as diferenças entre uma célula F⁺, uma Hfr e uma F′. Por que o cruzamento F⁺ × F⁻ converte quase todas as receptoras em F⁺, enquanto o cruzamento Hfr × F⁻ raramente gera Hfr?\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nNo cruzamento F⁺ × F⁻ transfere-se o plasmídeo inteiro e autônomo — a receptora recebe tudo o que é preciso para ser F⁺. Na Hfr, o F está integrado e é transferido em duas metades: uma ponta vai na frente, e o restante do F só entraria por último, depois de todo o cromossomo. Como a ponte conjugativa quase sempre se rompe antes, a receptora recebe DNA cromossômico mas um F incompleto, e permanece F⁻.\n\n\n\n4. O que é merodiploide parcial? Por que a F′ foi a ferramenta decisiva nos testes de complementação e dominância que estabeleceram o modelo do operon lac?",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 2 · Transferência gênica e mapeamento"
+    ]
+  },
+  {
+    "objectID": "listas/ed2-transferencia.html#parte-b-problemas-de-mapeamento",
+    "href": "listas/ed2-transferencia.html#parte-b-problemas-de-mapeamento",
+    "title": "Estudo dirigido 2 · Transferência gênica e mapeamento",
+    "section": "Parte B · Problemas de mapeamento",
+    "text": "Parte B · Problemas de mapeamento\n5. Conjugação interrompida. Um cruzamento Hfr × F⁻ é interrompido em liquidificador a intervalos regulares. Os marcadores do doador aparecem nas receptoras nos seguintes tempos:\n\n\n\nMarcador\nthr⁺\nazi^r\nton^r\nlac⁺\ngal⁺\n\n\n\n\nPrimeiro aparecimento (min)\n8\n9\n11\n18\n25\n\n\n\n\nDesenhe o mapa com as distâncias em minutos.\nQual é a ordem de transferência?\nPor que a frequência final de cada marcador entre as receptoras cai conforme o marcador está mais distante da origem?\nO que aconteceria com os tempos se o experimento fosse repetido com uma Hfr diferente?\n\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nA distância é a diferença de tempo: thr–azi = 1 min, azi–ton = 2 min, ton–lac = 7 min, lac–gal = 7 min. A queda de frequência com a distância reflete a ruptura aleatória da ponte conjugativa: quanto mais tempo o marcador leva para entrar, maior a chance de o casal já ter se separado. Com outra Hfr, mudam o ponto de origem e possivelmente o sentido da transferência — mas as distâncias relativas entre marcadores próximos se mantêm, e é por isso que mapas de várias Hfr somados fecham um círculo.\n\n\n\n6. Mapa circular a partir de várias Hfr. Quatro linhagens Hfr derivadas da mesma F⁺ transferem seis marcadores na ordem abaixo:\n\n\n\nLinhagem\nOrdem de transferência\n\n\n\n\nHfr 1\nA → B → C → D → E → F\n\n\nHfr 2\nD → E → F → A → B → C\n\n\nHfr 3\nC → B → A → F → E → D\n\n\nHfr 4\nE → D → C → B → A → F\n\n\n\n\nConstrua o mapa circular.\nIndique, para cada Hfr, o ponto de origem e o sentido da transferência.\nComo essas quatro linhagens surgiram a partir de uma única F⁺?\n\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nO mapa circular é A–B–C–D–E–F–A. Hfr 1 e Hfr 2 transferem no mesmo sentido (horário), a partir de origens diferentes; Hfr 3 e Hfr 4 transferem no sentido oposto (anti-horário). As quatro surgiram por integração do F em sítios diferentes, por recombinação homóloga entre sequências de inserção (IS) presentes tanto no F quanto no cromossomo; a orientação em que o F se integra determina o sentido da transferência. Este foi o argumento que provou que o cromossomo de E. coli é circular.\n\n\n\n7. Transdução de três fatores. Um lisado de P1 crescido em doador a⁺ b⁺ c⁺ é usado para transduzir a receptora a⁻ b⁻ c⁻. Selecionando um marcador de cada vez e examinando 100 transdutantes:\n\n\n\n\n\n\n\n\n\nMarcador selecionado\na⁺ entre eles\nb⁺ entre eles\nc⁺ entre eles\n\n\n\n\na⁺\n—\n60\n20\n\n\nb⁺\n60\n—\n45\n\n\nc⁺\n20\n45\n—\n\n\n\n\nQual é a ordem dos três genes?\nCalcule as distâncias usando a fórmula de Wu, \\(x = \\left(1 - \\dfrac{d}{L}\\right)^{3}\\), em que x é a frequência de cotransdução, d a distância e L ≈ 2 min o tamanho do fragmento transduzido por P1.\nAs distâncias são aditivas? O que explica a pequena discrepância?\n\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nA ordem é a – b – c: a cotransdução a–c (20%) é a menor, logo a e c são os extremos e b está no meio. Aplicando Wu com L = 2 min:\n\na–b: \\(d = 2\\,(1 - 0{,}60^{1/3}) = 2 \\times 0{,}157 ≈ 0{,}31\\) min\nb–c: \\(d = 2\\,(1 - 0{,}45^{1/3}) = 2 \\times 0{,}234 ≈ 0{,}47\\) min\na–c: \\(d = 2\\,(1 - 0{,}20^{1/3}) = 2 \\times 0{,}415 ≈ 0{,}83\\) min\n\nA soma 0,31 + 0,47 = 0,78 min aproxima bem o valor medido de 0,83 min. A discrepância vem de a fórmula supor que o fragmento transduzido tem sempre o mesmo tamanho e que a recombinação ocorre com igual probabilidade ao longo dele — nenhuma das duas suposições é exata. Note que a transdução mapeia a escala curta (fração de minuto) que a conjugação interrompida não resolve: os dois métodos são complementares.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 2 · Transferência gênica e mapeamento"
+    ]
+  },
+  {
+    "objectID": "listas/ed2-transferencia.html#parte-c-plasmídeos-e-elementos-móveis",
+    "href": "listas/ed2-transferencia.html#parte-c-plasmídeos-e-elementos-móveis",
+    "title": "Estudo dirigido 2 · Transferência gênica e mapeamento",
+    "section": "Parte C · Plasmídeos e elementos móveis",
+    "text": "Parte C · Plasmídeos e elementos móveis\n8. Defina grupo de incompatibilidade. Dois plasmídeos do mesmo grupo Inc podem ser mantidos estavelmente na mesma célula? Por quê?\n9. Explique os três mecanismos que mantêm um plasmídeo de baixo número de cópias em uma população sem seleção: partição ativa, resolução de multímeros e sistemas toxina–antitoxina.\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nO sistema toxina–antitoxina (morte pós-segregacional) merece atenção: a toxina é estável e a antitoxina instável, de modo que a célula que perde o plasmídeo degrada a antitoxina e é morta pela toxina remanescente. O plasmídeo não impede a perda — ele elimina quem o perdeu.\n\n\n\n10. Diferencie sequência de inserção (IS), transpóson composto, transpóson da família Tn3 e integron. Por que o integron não é, a rigor, um elemento transponível?\n11. Explique a variação de fase flagelar de Salmonella por inversão sítio-específica. Que vantagem seletiva esse mecanismo confere em um hospedeiro com sistema imune adaptativo?\n12. O que é um ICE (elemento integrativo e conjugativo)? Por que ele é descrito como “um híbrido de plasmídeo conjugativo e profago”?",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 2 · Transferência gênica e mapeamento"
+    ]
+  },
+  {
+    "objectID": "listas/ed2-transferencia.html#parte-d-questões-de-atualização",
+    "href": "listas/ed2-transferencia.html#parte-d-questões-de-atualização",
+    "title": "Estudo dirigido 2 · Transferência gênica e mapeamento",
+    "section": "Parte D · Questões de atualização",
+    "text": "Parte D · Questões de atualização\n13. Além dos três mecanismos clássicos, hoje se reconhecem outras rotas de transferência horizontal. Descreva brevemente: vesículas de membrana, agentes de transferência gênica (GTA), nanotubos e fusão celular. Por que esses mecanismos escaparam da detecção nos experimentos clássicos?\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nPorque os ensaios clássicos foram desenhados como testes de exclusão dos três mecanismos conhecidos: a vesícula resiste à DNase (como a transdução) mas não é um fago; o GTA é uma partícula do tipo fágico que empacota DNA cromossômico ao acaso e não carrega os próprios genes — seria classificado como transdução generalizada sem que se visse o fago. Os critérios operacionais estavam certos; eram apenas insuficientes.\n\n\n\n14. A transferência horizontal é a principal via de disseminação de resistência a antimicrobianos. O estudo GRAM estimou 1,14 milhão de mortes atribuíveis à resistência em 2021 e projeta 39,1 milhões acumuladas entre 2025 e 2050. Relacione essa estimativa com três elementos genéticos estudados nesta unidade e explique o papel de cada um.\n15. Toda célula que recebe DNA paga um preço. Descreva os sistemas de defesa que limitam a transferência horizontal: restrição-modificação, CRISPR-Cas, exclusão de superfície e o repertório recém-descrito de sistemas abortivos.\n\n\n\n\n\n\nDicaComentário\n\n\n\n\n\nA escala do fenômeno só ficou clara recentemente: o DefenseFinder, na versão 1.2.3 (2024), cataloga 152 sistemas de defesa em 264 subtipos — restrição-modificação e CRISPR são apenas dois deles. Os genes de defesa se concentram em ilhas de defesa e são, eles próprios, frequentemente transferidos horizontalmente. A imagem de uma bactéria “aberta” ao DNA externo precisa ser corrigida: a célula é intensamente seletiva.\n\n\n\n16. Por que a transferência horizontal tornou problemática a própria noção de árvore filogenética em procariotos? O que as filogenias atuais usam para contornar o problema?\n17. Questão integradora. Você isola, de um paciente, uma Klebsiella pneumoniae resistente a carbapenêmicos. Descreva um plano experimental para determinar: (a) se o gene de resistência está no cromossomo ou em um plasmídeo; (b) se é transferível por conjugação; (c) se está associado a um transpóson ou integron; (d) se a linhagem pertence a um clone já em circulação no hospital. Indique, para cada item, qual técnica usaria e qual seria o controle.\n\n\n\n\n\n\nNotaPara entregar\n\n\n\nOs três problemas de mapeamento (5, 6 e 7) com os cálculos, mais as questões 13, 15 e 17.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos",
+      "Estudo dirigido 2 · Transferência gênica e mapeamento"
+    ]
+  },
+  {
+    "objectID": "listas/listas.html",
+    "href": "listas/listas.html",
+    "title": "Estudos dirigidos",
+    "section": "",
+    "text": "Cada lista acompanha uma unidade e é a preparação para a avaliação progressiva correspondente. As questões misturam três tipos de exigência: definir, explicar um mecanismo e analisar dados — este último é o que mais aparece nas provas.\nVários itens trazem um comentário recolhido. Tente responder antes de abrir: a resposta pronta não ensina a montar o raciocínio.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos"
+    ]
+  },
+  {
+    "objectID": "listas/listas.html#o-que-cai-em-cada-avaliação",
+    "href": "listas/listas.html#o-que-cai-em-cada-avaliação",
+    "title": "Estudos dirigidos",
+    "section": "O que cai em cada avaliação",
+    "text": "O que cai em cada avaliação\n\n\n\nAvaliação\nAulas\nLista\n\n\n\n\nAP1\n01 a 06\nED 1\n\n\nAP2\n07 a 13\nED 2\n\n\nAP3\n14 a 19\nED 3\n\n\n\n\n\n\n\n\n\nCada lista termina com a indicação das questões para entregar. As demais são para estudo e serão discutidas nas aulas de revisão.",
+    "crumbs": [
+      "Cronograma",
+      "Estudos dirigidos"
+    ]
+  }
+]

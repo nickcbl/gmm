@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="744.945078pt" height="380.304pt" viewBox="0 0 744.945078 380.304" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T01:41:07.999628</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 380.304 
+L 744.945078 380.304 
+L 744.945078 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 81.414 213.4368 
+L 156.186 213.4368 
+Q 181.296 213.4368 181.296 188.4888 
+L 181.296 158.5512 
+Q 181.296 133.6032 156.186 133.6032 
+L 81.414 133.6032 
+Q 56.304 133.6032 56.304 158.5512 
+L 56.304 188.4888 
+Q 56.304 213.4368 81.414 213.4368 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #eef3f7; stroke: #2f4858; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 93.69 109.764 
+L 143.91 109.764 
+L 118.8 76.5 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #5b4a8b; stroke: #5b4a8b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 187.445511 144.723448 
+Q 224.819522 120.852305 259.837934 98.485706 
+" clip-path="url(#p844304ff9d)" style="fill: none; stroke: #9c4a1a; stroke-width: 2.5; stroke-linecap: round"/>
+    <path d="M 251.832213 99.327384 
+L 259.837934 98.485706 
+L 255.707843 105.39529 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #9c4a1a; stroke: #9c4a1a; stroke-width: 2.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 187.445511 202.316552 
+Q 224.819522 226.187695 259.837934 248.554294 
+" clip-path="url(#p844304ff9d)" style="fill: none; stroke: #245a7a; stroke-width: 2.5; stroke-linecap: round"/>
+    <path d="M 255.707843 241.64471 
+L 259.837934 248.554294 
+L 251.832213 247.712616 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #245a7a; stroke: #245a7a; stroke-width: 2.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 279.504 127.5048 
+L 359.856 127.5048 
+Q 384.966 127.5048 384.966 102.5568 
+L 384.966 78.1632 
+Q 384.966 53.2152 359.856 53.2152 
+L 279.504 53.2152 
+Q 254.394 53.2152 254.394 78.1632 
+L 254.394 102.5568 
+Q 254.394 127.5048 279.504 127.5048 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #fbf1ea; stroke: #9c4a1a; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 388.638501 90.36 
+Q 395.010528 90.36 398.587471 90.36 
+" clip-path="url(#p844304ff9d)" style="fill: none; stroke: #9c4a1a; stroke-width: 2.5; stroke-linecap: round"/>
+    <path d="M 391.387471 86.76 
+L 398.587471 90.36 
+L 391.387471 93.96 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #9c4a1a; stroke: #9c4a1a; stroke-width: 2.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 430.164 127.5048 
+L 510.516 127.5048 
+Q 535.626 127.5048 535.626 102.5568 
+L 535.626 78.1632 
+Q 535.626 53.2152 510.516 53.2152 
+L 430.164 53.2152 
+Q 405.054 53.2152 405.054 78.1632 
+L 405.054 102.5568 
+Q 405.054 127.5048 430.164 127.5048 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #fbf1ea; stroke: #9c4a1a; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 539.298501 90.36 
+Q 545.670528 90.36 549.247471 90.36 
+" clip-path="url(#p844304ff9d)" style="fill: none; stroke: #9c4a1a; stroke-width: 2.5; stroke-linecap: round"/>
+    <path d="M 542.047471 86.76 
+L 549.247471 90.36 
+L 542.047471 93.96 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #9c4a1a; stroke: #9c4a1a; stroke-width: 2.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 580.824 127.5048 
+L 661.176 127.5048 
+Q 686.286 127.5048 686.286 102.5568 
+L 686.286 78.1632 
+Q 686.286 53.2152 661.176 53.2152 
+L 580.824 53.2152 
+Q 555.714 53.2152 555.714 78.1632 
+L 555.714 102.5568 
+Q 555.714 127.5048 580.824 127.5048 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #fbf1ea; stroke: #9c4a1a; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 296.244 332.6328 
+L 387.756 332.6328 
+Q 412.866 332.6328 412.866 307.6848 
+L 412.866 283.2912 
+Q 412.866 258.3432 387.756 258.3432 
+L 296.244 258.3432 
+Q 271.134 258.3432 271.134 283.2912 
+L 271.134 307.6848 
+Q 271.134 332.6328 296.244 332.6328 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #eef3f7; stroke: #245a7a; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 463.644 332.6328 
+L 555.156 332.6328 
+Q 580.266 332.6328 580.266 307.6848 
+L 580.266 283.2912 
+Q 580.266 258.3432 555.156 258.3432 
+L 463.644 258.3432 
+Q 438.534 258.3432 438.534 283.2912 
+L 438.534 307.6848 
+Q 438.534 332.6328 463.644 332.6328 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #eef3f7; stroke: #245a7a; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 416.542588 295.488 
+Q 425.701792 295.488 432.065912 295.488 
+" clip-path="url(#p844304ff9d)" style="fill: none; stroke: #245a7a; stroke-width: 2.5; stroke-linecap: round"/>
+    <path d="M 424.865912 291.888 
+L 432.065912 295.488 
+L 424.865912 299.088 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #245a7a; stroke: #245a7a; stroke-width: 2.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 582.54912 254.777972 
+Q 601.470056 195.695826 619.538518 139.275594 
+" clip-path="url(#p844304ff9d)" style="fill: none; stroke-dasharray: 12.5,7.5; stroke-dashoffset: 0; stroke: #9c4a1a; stroke-width: 2.5; stroke-linecap: round"/>
+    <path d="M 613.914111 145.034591 
+L 619.538518 139.275594 
+L 620.771071 147.230518 
+z
+" clip-path="url(#p844304ff9d)" style="fill: #9c4a1a; stroke-dasharray: 12.5,7.5; stroke-dashoffset: 0; stroke: #9c4a1a; stroke-width: 2.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 118.8 109.764 
+L 118.8 131.94 
+" clip-path="url(#p844304ff9d)" style="fill: none; stroke: #5b4a8b; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2f4858" x="118.8" y="176.877656" transform="rotate(-0 118.8 176.877656)">bactéria</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #5b4a8b" transform="translate(54.923438 47.756719)">1. adsorção e injeção</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #5b4a8b" transform="translate(66.482813 62.64)">do ácido nucleico</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; fill: #9c4a1a" transform="translate(231.208425 99.150553) rotate(-32)">CICLO LÍTICO</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; fill: #245a7a" transform="translate(192.994963 165.305704) rotate(-328)">CICLO LISOGÊNICO</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(272.97125 80.015273)">2L. expressão de</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(276.6425 93.217422)">genes precoces</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(287.162109 106.607773)">(replicação)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(421.127031 79.795273)">3L. genes tardios:</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(420.344141 93.438281)">capsídeo e cauda;</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(440.371875 106.64043)">montagem</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(569.431484 86.71002)">4L. lise e liberação</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(571.853203 99.913027)">de 100–200 fagos</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(302.076016 284.095266)">2S. integração</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(299.081953 297.738273)">sítio-específica:</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(315.616328 312.783781)">PRÓFAGO</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(444.837305 285.613078)">3S. repressor cI mantém</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(455.169141 298.635949)">o prófago silencioso;</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(444.363164 311.23882)">replicado com o genoma</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #9c4a1a" transform="translate(645.386328 180.377984)">INDUÇÃO</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #9c4a1a" transform="translate(604.694922 193.580992)">(dano no DNA → RecA →</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #9c4a1a" transform="translate(629.116641 206.784)">clivagem de cI)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p844304ff9d">
+   <rect x="7.2" y="7.2" width="725.4" height="365.904"/>
+  </clipPath>
+ </defs>
+</svg>

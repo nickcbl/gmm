@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="872.868828pt" height="369.216pt" viewBox="0 0 872.868828 369.216" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T01:41:08.611663</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 369.216 
+L 872.868828 369.216 
+L 872.868828 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 29.52 84.816 
+L 157.86 84.816 
+L 157.86 57.096 
+L 29.52 57.096 
+z
+" clip-path="url(#pcd258de472)" style="fill: #ffffff; stroke: #1d6b57; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 162.324 84.816 
+L 212.544 84.816 
+L 212.544 57.096 
+L 162.324 57.096 
+z
+" clip-path="url(#pcd258de472)" style="fill: #ffffff; stroke: #4f5a60; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 217.008 84.816 
+L 240.444 84.816 
+L 228.726 57.096 
+z
+" clip-path="url(#pcd258de472)" style="fill: #5b4a8b; stroke: #5b4a8b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 242.676 84.816 
+L 277.272 84.816 
+L 277.272 57.096 
+L 242.676 57.096 
+z
+" clip-path="url(#pcd258de472)" style="fill: #fbf1ea; stroke: #9c4a1a; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 280.62 84.816 
+L 304.056 84.816 
+L 292.338 57.096 
+z
+" clip-path="url(#pcd258de472)" style="fill: #5b4a8b; stroke: #5b4a8b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 306.288 84.816 
+L 340.884 84.816 
+L 340.884 57.096 
+L 306.288 57.096 
+z
+" clip-path="url(#pcd258de472)" style="fill: #fbf1ea; stroke: #9c4a1a; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 344.232 84.816 
+L 367.668 84.816 
+L 355.95 57.096 
+z
+" clip-path="url(#pcd258de472)" style="fill: #5b4a8b; stroke: #5b4a8b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 369.9 84.816 
+L 404.496 84.816 
+L 404.496 57.096 
+L 369.9 57.096 
+z
+" clip-path="url(#pcd258de472)" style="fill: #fbf1ea; stroke: #9c4a1a; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 407.844 84.816 
+L 431.28 84.816 
+L 419.562 57.096 
+z
+" clip-path="url(#pcd258de472)" style="fill: #5b4a8b; stroke: #5b4a8b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 433.512 84.816 
+L 468.108 84.816 
+L 468.108 57.096 
+L 433.512 57.096 
+z
+" clip-path="url(#pcd258de472)" style="fill: #fbf1ea; stroke: #9c4a1a; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 471.456 84.816 
+L 494.892 84.816 
+L 483.174 57.096 
+z
+" clip-path="url(#pcd258de472)" style="fill: #5b4a8b; stroke: #5b4a8b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 32.868 192.3696 
+L 706.932 192.3696 
+Q 711.396 192.3696 711.396 187.9344 
+L 711.396 141.3648 
+Q 711.396 136.9296 706.932 136.9296 
+L 32.868 136.9296 
+Q 28.404 136.9296 28.404 141.3648 
+L 28.404 187.9344 
+Q 28.404 192.3696 32.868 192.3696 
+z
+" clip-path="url(#pcd258de472)" style="fill: #ffffff; stroke: #1d6b57; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 32.868 256.1256 
+L 706.932 256.1256 
+Q 711.396 256.1256 711.396 251.6904 
+L 711.396 205.1208 
+Q 711.396 200.6856 706.932 200.6856 
+L 32.868 200.6856 
+Q 28.404 200.6856 28.404 205.1208 
+L 28.404 251.6904 
+Q 28.404 256.1256 32.868 256.1256 
+z
+" clip-path="url(#pcd258de472)" style="fill: #ffffff; stroke: #5b4a8b; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 32.868 319.8816 
+L 706.932 319.8816 
+Q 711.396 319.8816 711.396 315.4464 
+L 711.396 268.8768 
+Q 711.396 264.4416 706.932 264.4416 
+L 32.868 264.4416 
+Q 28.404 264.4416 28.404 268.8768 
+L 28.404 315.4464 
+Q 28.404 319.8816 32.868 319.8816 
+z
+" clip-path="url(#pcd258de472)" style="fill: #ffffff; stroke: #9c4a1a; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2f4858" x="18.36" y="30.937969" transform="rotate(-0 18.36 30.937969)">O locus CRISPR-Cas</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1d6b57" x="93.69" y="73.813422" transform="rotate(-0 93.69 73.813422)">genes cas</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4f5a60" x="187.434" y="74.033852" transform="rotate(-0 187.434 74.033852)">líder</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4f5a60" x="297.36" y="106.992" transform="rotate(-0 297.36 106.992)">repetições (losangos) alternadas com espaçadores — cada espaçador é a memória de um invasor</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1d6b57" x="49.05" y="169.521871" transform="rotate(-0 49.05 169.521871)">1 · ADAPTAÇÃO</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(202.5 161.060182)">Cas1–Cas2 capturam um protoespaçador do invasor</text>
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(202.5 175.323326)">(adjacente a um PAM) e o inserem no início do arranjo</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5b4a8b" x="49.05" y="233.277871" transform="rotate(-0 49.05 233.277871)">2 · EXPRESSÃO</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(202.5 225.276182)">O arranjo é transcrito em pré-crRNA e processado</text>
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(202.5 239.079326)">em crRNAs individuais (Cas6, ou RNase III + tracrRNA)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9c4a1a" x="49.05" y="297.010434" transform="rotate(-0 49.05 297.010434)">3 · INTERFERÊNCIA</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(202.5 289.032182)">O complexo efetor guiado pelo crRNA encontra a sequência</text>
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(202.5 302.835326)">complementar com PAM e a cliva</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2f4858" x="29.52" y="353.7" transform="rotate(-0 29.52 353.7)">O PAM (protospacer adjacent motif) está presente no invasor e ausente do arranjo CRISPR: é assim que o sistema evita cortar o próprio genoma.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcd258de472">
+   <rect x="7.2" y="7.2" width="725.4" height="354.816"/>
+  </clipPath>
+ </defs>
+</svg>

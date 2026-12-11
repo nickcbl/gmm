@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="767.7pt" height="324.864pt" viewBox="0 0 767.7 324.864" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T01:35:27.510208</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324.864 
+L 767.7 324.864 
+L 767.7 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 40.68 121.913817 
+L 90.9 121.913817 
+L 90.9 102.970251 
+L 40.68 102.970251 
+z
+" clip-path="url(#p2ec459be2f)" style="fill: #ffffff; stroke: #2f4858; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 113.22 121.913817 
+L 163.44 121.913817 
+L 163.44 102.970251 
+L 113.22 102.970251 
+z
+" clip-path="url(#p2ec459be2f)" style="fill: #ffffff; stroke: #2f4858; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 185.76 121.913817 
+L 235.98 121.913817 
+L 235.98 102.970251 
+L 185.76 102.970251 
+z
+" clip-path="url(#p2ec459be2f)" style="fill: #ffffff; stroke: #2f4858; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 258.3 121.913817 
+L 308.52 121.913817 
+L 308.52 102.970251 
+L 258.3 102.970251 
+z
+" clip-path="url(#p2ec459be2f)" style="fill: #ffffff; stroke: #2f4858; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 121.59 99.81299 
+C 128.989166 99.81299 136.086278 98.0942 141.318279 95.035165 
+C 146.55028 91.976129 149.49 87.826604 149.49 83.500475 
+C 149.49 79.174345 146.55028 75.02482 141.318279 71.965784 
+C 136.086278 68.906749 128.989166 67.187959 121.59 67.187959 
+C 114.190834 67.187959 107.093722 68.906749 101.861721 71.965784 
+C 96.62972 75.02482 93.69 79.174345 93.69 83.500475 
+C 93.69 87.826604 96.62972 91.976129 101.861721 95.035165 
+C 107.093722 98.0942 114.190834 99.81299 121.59 99.81299 
+z
+" clip-path="url(#p2ec459be2f)" style="fill: #eef3f7; stroke: #245a7a; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 196.92 201.897763 
+L 224.82 238.732475 
+L 280.62 238.732475 
+L 308.52 201.897763 
+" clip-path="url(#p2ec459be2f)" style="fill: none; stroke: #9c4a1a; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 425.7 121.913817 
+L 475.92 121.913817 
+L 475.92 102.970251 
+L 425.7 102.970251 
+z
+" clip-path="url(#p2ec459be2f)" style="fill: #ffffff; stroke: #2f4858; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 498.24 121.913817 
+L 548.46 121.913817 
+L 548.46 102.970251 
+L 498.24 102.970251 
+z
+" clip-path="url(#p2ec459be2f)" style="fill: #ffffff; stroke: #2f4858; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 570.78 121.913817 
+L 621 121.913817 
+L 621 102.970251 
+L 570.78 102.970251 
+z
+" clip-path="url(#p2ec459be2f)" style="fill: #ffffff; stroke: #2f4858; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 643.32 121.913817 
+L 693.54 121.913817 
+L 693.54 102.970251 
+L 643.32 102.970251 
+z
+" clip-path="url(#p2ec459be2f)" style="fill: #ffffff; stroke: #2f4858; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 442.44 99.81299 
+C 449.839166 99.81299 456.936278 98.0942 462.168279 95.035165 
+C 467.40028 91.976129 470.34 87.826604 470.34 83.500475 
+C 470.34 79.174345 467.40028 75.02482 462.168279 71.965784 
+C 456.936278 68.906749 449.839166 67.187959 442.44 67.187959 
+C 435.040834 67.187959 427.943722 68.906749 422.711721 71.965784 
+C 417.47972 75.02482 414.54 79.174345 414.54 83.500475 
+C 414.54 87.826604 417.47972 91.976129 422.711721 95.035165 
+C 427.943722 98.0942 435.040834 99.81299 442.44 99.81299 
+z
+" clip-path="url(#p2ec459be2f)" style="fill: #eef3f7; stroke: #245a7a; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 492.66 201.897763 
+L 520.56 238.732475 
+L 576.36 238.732475 
+L 604.26 201.897763 
+" clip-path="url(#p2ec459be2f)" style="fill: none; stroke: #1d6b57; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 634.162758 222.946169 
+Q 685.16987 222.946169 733.381897 222.946169 
+" clip-path="url(#p2ec459be2f)" style="fill: none; stroke: #1d6b57; stroke-width: 2.5; stroke-linecap: round"/>
+    <path d="M 726.181897 219.346169 
+L 733.381897 222.946169 
+L 726.181897 226.546169 
+z
+" clip-path="url(#p2ec459be2f)" style="fill: #1d6b57; stroke: #1d6b57; stroke-width: 2.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 23.94 112.442034 
+L 358.74 112.442034 
+" clip-path="url(#p2ec459be2f)" style="fill: none; stroke: #2f4858; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 408.96 112.442034 
+L 743.76 112.442034 
+" clip-path="url(#p2ec459be2f)" style="fill: none; stroke: #2f4858; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 383.85 280.829288 
+L 383.85 28.248407 
+" clip-path="url(#p2ec459be2f)" style="fill: none; stroke: #d3d1c7; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9c4a1a" x="23.94" y="33.624118" transform="rotate(-0 23.94 33.624118)">Triptofano ABUNDANTE</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2f4858" x="65.79" y="115.559221" transform="rotate(-0 65.79 115.559221)">1</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2f4858" x="138.33" y="115.559221" transform="rotate(-0 138.33 115.559221)">2</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2f4858" x="210.87" y="115.559221" transform="rotate(-0 210.87 115.559221)">3</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2f4858" x="283.41" y="115.559221" transform="rotate(-0 283.41 115.559221)">4</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4f5a60" x="23.94" y="141.383593" transform="rotate(-0 23.94 141.383593)">sequência-líder do mRNA (regiões 1–4)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #245a7a" x="121.59" y="85.968619" transform="rotate(-0 121.59 85.968619)">ribossomo</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2328" x="29.52" y="170.325153" transform="rotate(-0 29.52 170.325153)">O ribossomo traduz rápido os códons Trp e cobre a região 2.</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #9c4a1a" transform="translate(159.324375 272.730292)">grampo 3:4 = TERMINADOR</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #9c4a1a" transform="translate(190.27125 287.349198)">transcrição aborta</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1d6b57" x="408.96" y="33.624118" transform="rotate(-0 408.96 33.624118)">Triptofano ESCASSO</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2f4858" x="450.81" y="115.559221" transform="rotate(-0 450.81 115.559221)">1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2f4858" x="523.35" y="115.559221" transform="rotate(-0 523.35 115.559221)">2</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2f4858" x="595.89" y="115.559221" transform="rotate(-0 595.89 115.559221)">3</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2f4858" x="668.43" y="115.559221" transform="rotate(-0 668.43 115.559221)">4</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4f5a60" x="408.96" y="141.383593" transform="rotate(-0 408.96 141.383593)">sequência-líder do mRNA (regiões 1–4)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #245a7a" x="442.44" y="85.968619" transform="rotate(-0 442.44 85.968619)">ribossomo</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2328" x="414.54" y="170.325153" transform="rotate(-0 414.54 170.325153)">O ribossomo para nos códons Trp e fica sobre a região 1.</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1d6b57" transform="translate(439.074375 272.730292)">grampo 2:3 = ANTITERMINADOR</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1d6b57" transform="translate(420.29625 287.613573)">(não há terminador: a RNA pol segue)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1d6b57" x="685.17" y="209.790915" transform="rotate(-0 685.17 209.790915)">segue para trpE…</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2ec459be2f">
+   <rect x="7.2" y="7.2" width="753.3" height="310.464"/>
+  </clipPath>
+ </defs>
+</svg>

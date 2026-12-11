@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="963.36pt" height="416.16pt" viewBox="0 0 963.36 416.16" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T01:41:08.231530</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 416.16 
+L 963.36 416.16 
+L 963.36 0 
+L -0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 39.035455 98.2656 
+C 43.913552 98.2656 48.592512 96.431215 52.041848 93.166446 
+C 55.491184 89.901678 57.429273 85.47308 57.429273 80.856 
+C 57.429273 76.23892 55.491184 71.810322 52.041848 68.545554 
+C 48.592512 65.280785 43.913552 63.4464 39.035455 63.4464 
+C 34.157357 63.4464 29.478397 65.280785 26.029061 68.545554 
+C 22.579725 71.810322 20.641636 76.23892 20.641636 80.856 
+C 20.641636 85.47308 22.579725 89.901678 26.029061 93.166446 
+C 29.478397 96.431215 34.157357 98.2656 39.035455 98.2656 
+z
+" clip-path="url(#p313d79333f)" style="fill: #9c4a1a; stroke: #9c4a1a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 39.035455 183.3048 
+C 43.913552 183.3048 48.592512 181.470415 52.041848 178.205646 
+C 55.491184 174.940878 57.429273 170.51228 57.429273 165.8952 
+C 57.429273 161.27812 55.491184 156.849522 52.041848 153.584754 
+C 48.592512 150.319985 43.913552 148.4856 39.035455 148.4856 
+C 34.157357 148.4856 29.478397 150.319985 26.029061 153.584754 
+C 22.579725 156.849522 20.641636 161.27812 20.641636 165.8952 
+C 20.641636 170.51228 22.579725 174.940878 26.029061 178.205646 
+C 29.478397 181.470415 34.157357 183.3048 39.035455 183.3048 
+z
+" clip-path="url(#p313d79333f)" style="fill: #9c4a1a; stroke: #9c4a1a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 39.035455 268.344 
+C 43.913552 268.344 48.592512 266.509615 52.041848 263.244846 
+C 55.491184 259.980078 57.429273 255.55148 57.429273 250.9344 
+C 57.429273 246.31732 55.491184 241.888722 52.041848 238.623954 
+C 48.592512 235.359185 43.913552 233.5248 39.035455 233.5248 
+C 34.157357 233.5248 29.478397 235.359185 26.029061 238.623954 
+C 22.579725 241.888722 20.641636 246.31732 20.641636 250.9344 
+C 20.641636 255.55148 22.579725 259.980078 26.029061 263.244846 
+C 29.478397 266.509615 34.157357 268.344 39.035455 268.344 
+z
+" clip-path="url(#p313d79333f)" style="fill: #9c4a1a; stroke: #9c4a1a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 39.035455 353.3832 
+C 43.913552 353.3832 48.592512 351.548815 52.041848 348.284046 
+C 55.491184 345.019278 57.429273 340.59068 57.429273 335.9736 
+C 57.429273 331.35652 55.491184 326.927922 52.041848 323.663154 
+C 48.592512 320.398385 43.913552 318.564 39.035455 318.564 
+C 34.157357 318.564 29.478397 320.398385 26.029061 323.663154 
+C 22.579725 326.927922 20.641636 331.35652 20.641636 335.9736 
+C 20.641636 340.59068 22.579725 345.019278 26.029061 348.284046 
+C 29.478397 351.548815 34.157357 353.3832 39.035455 353.3832 
+z
+" clip-path="url(#p313d79333f)" style="fill: #9c4a1a; stroke: #9c4a1a; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 39.035455 102.2832 
+L 39.035455 144.468 
+" clip-path="url(#p313d79333f)" style="fill: none; stroke: #9c4a1a; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 39.035455 187.3224 
+L 39.035455 229.5072 
+" clip-path="url(#p313d79333f)" style="fill: none; stroke: #9c4a1a; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 39.035455 272.3616 
+L 39.035455 314.5464 
+" clip-path="url(#p313d79333f)" style="fill: none; stroke: #9c4a1a; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9c4a1a" x="14.274545" y="27.641969" transform="rotate(-0 14.274545 27.641969)">GENERALIZADA (ciclo lítico, p. ex. P22, P1)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="39.035455" y="83.973187" transform="rotate(-0 39.035455 83.973187)">1</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(74.408182 77.012016)">Fago lítico infecta a doadora e</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(74.408182 91.415297)">degrada o cromossomo hospedeiro</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="39.035455" y="169.012387" transform="rotate(-0 39.035455 169.012387)">2</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(74.408182 154.369575)">Erro de empacotamento: um</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(74.408182 168.772856)">fragmento QUALQUER do DNA</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(74.408182 183.656137)">bacteriano entra no capsídeo</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="39.035455" y="254.051587" transform="rotate(-0 39.035455 254.051587)">3</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(74.408182 247.090416)">A partícula transdutora injeta</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(74.408182 261.493697)">DNA bacteriano na receptora</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="39.035455" y="339.090787" transform="rotate(-0 39.035455 339.090787)">4</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(74.408182 324.825787)">Recombinação homóloga</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(74.408182 339.229069)">integra o fragmento</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(74.408182 353.836725)">(ou ele se perde: transdução abortiva)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 521.075455 98.2656 
+C 525.953552 98.2656 530.632512 96.431215 534.081848 93.166446 
+C 537.531184 89.901678 539.469273 85.47308 539.469273 80.856 
+C 539.469273 76.23892 537.531184 71.810322 534.081848 68.545554 
+C 530.632512 65.280785 525.953552 63.4464 521.075455 63.4464 
+C 516.197357 63.4464 511.518397 65.280785 508.069061 68.545554 
+C 504.619725 71.810322 502.681636 76.23892 502.681636 80.856 
+C 502.681636 85.47308 504.619725 89.901678 508.069061 93.166446 
+C 511.518397 96.431215 516.197357 98.2656 521.075455 98.2656 
+z
+" clip-path="url(#p8390a7971e)" style="fill: #245a7a; stroke: #245a7a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 521.075455 183.3048 
+C 525.953552 183.3048 530.632512 181.470415 534.081848 178.205646 
+C 537.531184 174.940878 539.469273 170.51228 539.469273 165.8952 
+C 539.469273 161.27812 537.531184 156.849522 534.081848 153.584754 
+C 530.632512 150.319985 525.953552 148.4856 521.075455 148.4856 
+C 516.197357 148.4856 511.518397 150.319985 508.069061 153.584754 
+C 504.619725 156.849522 502.681636 161.27812 502.681636 165.8952 
+C 502.681636 170.51228 504.619725 174.940878 508.069061 178.205646 
+C 511.518397 181.470415 516.197357 183.3048 521.075455 183.3048 
+z
+" clip-path="url(#p8390a7971e)" style="fill: #245a7a; stroke: #245a7a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 521.075455 268.344 
+C 525.953552 268.344 530.632512 266.509615 534.081848 263.244846 
+C 537.531184 259.980078 539.469273 255.55148 539.469273 250.9344 
+C 539.469273 246.31732 537.531184 241.888722 534.081848 238.623954 
+C 530.632512 235.359185 525.953552 233.5248 521.075455 233.5248 
+C 516.197357 233.5248 511.518397 235.359185 508.069061 238.623954 
+C 504.619725 241.888722 502.681636 246.31732 502.681636 250.9344 
+C 502.681636 255.55148 504.619725 259.980078 508.069061 263.244846 
+C 511.518397 266.509615 516.197357 268.344 521.075455 268.344 
+z
+" clip-path="url(#p8390a7971e)" style="fill: #245a7a; stroke: #245a7a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 521.075455 353.3832 
+C 525.953552 353.3832 530.632512 351.548815 534.081848 348.284046 
+C 537.531184 345.019278 539.469273 340.59068 539.469273 335.9736 
+C 539.469273 331.35652 537.531184 326.927922 534.081848 323.663154 
+C 530.632512 320.398385 525.953552 318.564 521.075455 318.564 
+C 516.197357 318.564 511.518397 320.398385 508.069061 323.663154 
+C 504.619725 326.927922 502.681636 331.35652 502.681636 335.9736 
+C 502.681636 340.59068 504.619725 345.019278 508.069061 348.284046 
+C 511.518397 351.548815 516.197357 353.3832 521.075455 353.3832 
+z
+" clip-path="url(#p8390a7971e)" style="fill: #245a7a; stroke: #245a7a; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 521.075455 102.2832 
+L 521.075455 144.468 
+" clip-path="url(#p8390a7971e)" style="fill: none; stroke: #245a7a; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 521.075455 187.3224 
+L 521.075455 229.5072 
+" clip-path="url(#p8390a7971e)" style="fill: none; stroke: #245a7a; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 521.075455 272.3616 
+L 521.075455 314.5464 
+" clip-path="url(#p8390a7971e)" style="fill: none; stroke: #245a7a; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #245a7a" x="496.314545" y="27.641969" transform="rotate(-0 496.314545 27.641969)">ESPECIALIZADA (ciclo lisogênico, p. ex. λ)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="521.075455" y="83.973187" transform="rotate(-0 521.075455 83.973187)">1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(556.448182 69.330375)">Fago temperado integra-se em</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(556.448182 84.213656)">um sítio específico (attB, p. ex.</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(556.448182 98.616938)">gal–bio em λ)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="521.075455" y="169.012387" transform="rotate(-0 521.075455 169.012387)">2</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(556.448182 154.471763)">Excisão IMPRECISA leva</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(556.448182 169.355044)">genes vizinhos ao sítio</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(556.448182 183.758325)">(λdgal, λdbio)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="521.075455" y="254.051587" transform="rotate(-0 521.075455 254.051587)">3</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(556.448182 246.850884)">O fago defectivo transduz</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(556.448182 261.253228)">SEMPRE os mesmos genes</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="521.075455" y="339.090787" transform="rotate(-0 521.075455 339.090787)">4</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(556.448182 332.129616)">Integração do fago híbrido:</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2328" transform="translate(556.448182 346.532897)">receptora fica merodiploide</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p313d79333f">
+   <rect x="7.2" y="7.2" width="466.92" height="401.76"/>
+  </clipPath>
+  <clipPath id="p8390a7971e">
+   <rect x="489.24" y="7.2" width="466.92" height="401.76"/>
+  </clipPath>
+ </defs>
+</svg>
